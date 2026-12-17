@@ -171,7 +171,8 @@ class EmbeddedTomcatContextLoader extends AbstractGenericContextLoader {
     /**
      * Deploy Tomcat Context from the {@link EmbeddedTomcatConfiguration} config
      *
-     * @param config the {@link EmbeddedTomcatConfiguration} config
+     * @param applicationContext the {@link ConfigurableApplicationContext} to deploy the Tomcat Context from
+     * @param config             the {@link EmbeddedTomcatConfiguration} config
      * @return the instance of {@link Context}
      * @throws Exception
      */

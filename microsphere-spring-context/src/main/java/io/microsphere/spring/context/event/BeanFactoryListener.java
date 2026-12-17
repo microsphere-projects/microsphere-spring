@@ -79,7 +79,6 @@ public interface BeanFactoryListener extends EventListener {
      * is frozen.
      *
      * @param beanFactory {@link ConfigurableListableBeanFactory}
-     * @param beanFactory {@link ConfigurableListableBeanFactory}
      */
     void onBeanFactoryConfigurationFrozen(ConfigurableListableBeanFactory beanFactory);
 

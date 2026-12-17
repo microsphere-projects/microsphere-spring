@@ -108,6 +108,7 @@ public interface BeanListener extends EventListener {
      * @param mergedBeanDefinition the merged {@link RootBeanDefinition BeanDefinition}
      * @param factoryBean          the factory bean(optional)
      * @param factoryMethod        the factory {@link Method} for bean instantiation
+     * @param args                 the arguments of {@link Constructor constructor}
      */
     void onBeforeBeanInstantiate(String beanName, RootBeanDefinition mergedBeanDefinition, Object factoryBean, Method factoryMethod, Object[] args);
 
