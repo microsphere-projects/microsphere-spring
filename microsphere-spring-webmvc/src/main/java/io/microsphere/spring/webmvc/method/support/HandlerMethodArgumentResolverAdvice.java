@@ -40,7 +40,6 @@ public interface HandlerMethodArgumentResolverAdvice {
      * @param mavContainer  the ModelAndViewContainer for the current request
      * @param webRequest    the current request
      * @param binderFactory a factory for creating {@link WebDataBinder} instances
-     * @return the resolved argument value, or {@code null} if not resolvable
      * @throws Exception in case of errors with the preparation of argument values
      */
     void beforeResolveArgument(MethodParameter parameter, @Nullable ModelAndViewContainer mavContainer,
@@ -55,7 +54,6 @@ public interface HandlerMethodArgumentResolverAdvice {
      * @param mavContainer     the ModelAndViewContainer for the current request
      * @param webRequest       the current request
      * @param binderFactory    a factory for creating {@link WebDataBinder} instances
-     * @return the resolved argument value, or {@code null} if not resolvable
      * @throws Exception in case of errors with the preparation of argument values
      */
     void afterResolveArgument(MethodParameter parameter, Object resolvedArgument, @Nullable ModelAndViewContainer mavContainer,
