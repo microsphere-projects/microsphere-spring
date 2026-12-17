@@ -392,11 +392,13 @@ public abstract class AnnotationUtils {
     /**
      * Get the {@link AnnotationAttributes}
      *
-     * @param annotatedElement     {@link AnnotatedElement the annotated element}
-     * @param annotationType       the {@link Class tyoe} pf {@link Annotation annotation}
-     * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
-     * @param ignoreDefaultValue   whether ignore default value or not
-     * @param ignoreAttributeNames the attribute names of annotation should be ignored
+     * @param annotatedElement       {@link AnnotatedElement the annotated element}
+     * @param annotationType         the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param propertyResolver       {@link PropertyResolver} instance, e.g {@link Environment}
+     * @param classValuesAsString    whether to turn class references into Strings (or to preserve them as {@link Class} references)
+     * @param nestedAnnotationsAsMap whether to turn nested {@link Annotation annotations} into {@link AnnotationAttributes} maps
+     * @param ignoreDefaultValue     whether ignore default value or not
+     * @param ignoreAttributeNames   the attribute names of annotation should be ignored
      * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
      */
     @Nullable
@@ -634,8 +636,9 @@ public abstract class AnnotationUtils {
     /**
      * filter the {@link AnnotationAttributes}
      *
-     * @param annotationAttributes the attributes of specified {@link Annotation}
+     * @param annotation           the specified {@link Annotation}
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
+     * @param annotationAttributes the attributes of specified {@link Annotation}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
      * @return non-null

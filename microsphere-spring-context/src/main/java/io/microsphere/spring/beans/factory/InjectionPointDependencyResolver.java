@@ -25,7 +25,6 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.lang.reflect.Parameter;
-import java.util.List;
 import java.util.Set;
 
 /**
@@ -107,7 +106,6 @@ public interface InjectionPointDependencyResolver {
      *                           was annotated by the annotation
      * @param beanFactory        {@link ConfigurableListableBeanFactory}
      * @param dependentBeanNames the dependent bean names to be manipulated
-     * @return non-null read-only {@link List}
      */
     void resolve(Parameter parameter, ConfigurableListableBeanFactory beanFactory, Set<String> dependentBeanNames);
 }

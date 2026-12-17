@@ -133,8 +133,6 @@ public abstract class AbstractWebMvcTest {
 
     /**
      * Test {@link TestController#helloWorld()}
-     *
-     * @throws Exception If failed to execute {@link MockMvc#perform(RequestBuilder)}
      */
     public void testError() {
         assertThrows(ServletException.class, () -> this.mockMvc.perform(get("/test/error")
