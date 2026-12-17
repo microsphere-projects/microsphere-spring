@@ -231,7 +231,8 @@ public class AnnotatedInjectionBeanPostProcessor implements SmartInstantiationAw
     private int cacheSize;
 
     /**
-     * @param annotationType the single type of {@link Annotation annotation}
+     * @param annotationType        the single type of {@link Annotation annotation}
+     * @param otherAnnotationTypes  the other types of {@link Annotation annotations}
      */
     public AnnotatedInjectionBeanPostProcessor(Class<? extends Annotation> annotationType, Class<? extends Annotation>... otherAnnotationTypes) {
         this(ofList(combine(annotationType, otherAnnotationTypes)));

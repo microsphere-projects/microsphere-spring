@@ -46,8 +46,8 @@ import static org.springframework.util.StringUtils.hasText;
  * A logical disjunction (' || ') request condition that matches a request
  * against a set of URL path patterns.
  *
- * <p>In contrast to {@link PathPatternsRequestCondition} which uses parsed
- * {@link PathPattern}s, this condition does String pattern matching via
+ * <p>In contrast to {@link org.springframework.web.servlet.mvc.condition.PathPatternsRequestCondition PathPatternsRequestCondition}
+ * which uses parsed {@link PathPattern}s, this condition does String pattern matching via
  * {@link org.springframework.util.AntPathMatcher AntPathMatcher}.
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>

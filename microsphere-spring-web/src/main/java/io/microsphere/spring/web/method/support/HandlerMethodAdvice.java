@@ -51,7 +51,6 @@ public interface HandlerMethodAdvice {
      * @param resolvedArgument the resolved argument
      * @param handlerMethod    the method to handle
      * @param webRequest       the current request
-     * @return the resolved argument value, or {@code null} if not resolvable
      * @throws Exception in case of errors with the preparation of argument values
      */
     default void afterResolveArgument(MethodParameter parameter, Object resolvedArgument, HandlerMethod handlerMethod,

@@ -35,7 +35,7 @@ public abstract class PropertyValuesUtils implements Utils {
      * @param environment the {@link ConfigurableEnvironment} to extract properties from
      * @param prefix      the prefix used to filter properties (e.g., "database.")
      * @return a {@link PropertyValues} instance containing the filtered properties
-     * @throws IllegalArgumentException if the provided environment is null
+     * @throws NullPointerException if the provided environment is null
      */
     public static PropertyValues getSubPropertyValues(ConfigurableEnvironment environment, String prefix) {
         Map<String, Object> subProperties = getSubProperties(environment.getPropertySources(), environment, prefix);

@@ -32,7 +32,7 @@ import java.util.List;
  * <p>
  * The URL pattern : "spring:env:{type}://...",
  * <ul>
- *     <li>{type} : the source type(optional), {@link #PROPERTY_SOURCES_TYPE "property-sources"}(as default when type is absent)
+ *     <li>{type} : the source type(required), one of {@link #PROPERTY_SOURCES_TYPE "property-sources"}
  *     or {@link #PROFILES_TYPE "profiles"}</li>
  * </ul>
  *
