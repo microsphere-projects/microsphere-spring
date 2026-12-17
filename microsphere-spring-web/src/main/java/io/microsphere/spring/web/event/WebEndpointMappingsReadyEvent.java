@@ -40,7 +40,7 @@ public class WebEndpointMappingsReadyEvent extends ApplicationContextEvent {
      *
      * @param source   the {@code ApplicationContext} that the event is raised for
      *                 (must not be {@code null})
-     * @param mappings {@lin WebEndpointMapping} list
+     * @param mappings {@link WebEndpointMapping} list
      */
     public WebEndpointMappingsReadyEvent(ApplicationContext source, Collection<WebEndpointMapping> mappings) {
         super(source);

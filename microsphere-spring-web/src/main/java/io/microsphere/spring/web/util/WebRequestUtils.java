@@ -136,8 +136,7 @@ public abstract class WebRequestUtils {
      * Return a previously {@link UrlPathHelper#getLookupPathForRequest resolved} lookupPath.
      *
      * @param request the current request
-     * @return the previously resolved lookupPath
-     * @throws IllegalArgumentException if the lookup path is not found
+     * @return the previously resolved lookupPath, or {@code null} if none was resolved for the request
      */
     public static String getResolvedLookupPath(@Nonnull NativeWebRequest request) {
         String lookupPath = REQUEST.getAttribute(request, PATH_ATTRIBUTE);
