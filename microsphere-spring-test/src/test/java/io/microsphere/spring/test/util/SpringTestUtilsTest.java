@@ -18,10 +18,15 @@
 package io.microsphere.spring.test.util;
 
 import org.junit.jupiter.api.Test;
+import org.springframework.context.ConfigurableApplicationContext;
+
+import java.util.concurrent.atomic.AtomicReference;
 
 import static io.microsphere.spring.test.util.SpringTestUtils.testInSpringContainer;
 import static io.microsphere.util.ExceptionUtils.create;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 /**
@@ -53,5 +58,29 @@ class SpringTestUtilsTest {
         assertThrows(RuntimeException.class, () -> testInSpringContainer(context -> {
             throw create(Throwable.class);
         }, SpringTestUtilsTest.class));
+    }
+
+    @Test
+    void testTestInSpringContainerClosesContextOnFailure() {
+        AtomicReference<ConfigurableApplicationContext> contextRef = new AtomicReference<>();
+        assertThrows(RuntimeException.class, () -> testInSpringContainer(context -> {
+            contextRef.set(context);
+            throw new IllegalStateException("boom");
+        }, SpringTestUtilsTest.class));
+        assertNotNull(contextRef.get());
+        assertFalse(contextRef.get().isActive());
+    }
+
+    @Test
+    void testTestInSpringContainerPreservesAssertionError() {
+        AtomicReference<ConfigurableApplicationContext> contextRef = new AtomicReference<>();
+        AssertionError error = new AssertionError("expected failure");
+        AssertionError thrown = assertThrows(AssertionError.class, () -> testInSpringContainer(context -> {
+            contextRef.set(context);
+            throw error;
+        }, SpringTestUtilsTest.class));
+        assertSame(error, thrown);
+        assertNotNull(contextRef.get());
+        assertFalse(contextRef.get().isActive());
     }
 }
