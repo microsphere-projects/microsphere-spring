@@ -71,12 +71,12 @@ public interface EnvironmentEnabled {
         Logger logger = getLogger(currentClass);
         if (enabled) {
             if (logger.isTraceEnabled()) {
-                logger.trace("The {} is enabled, if it needs to be disabled[defalt : '{}'], please set the property '{}' to 'false' .",
+                logger.trace("The {} is enabled, if it needs to be disabled[default : '{}'], please set the property '{}' to 'false' .",
                         currentClass, getDefaultEnabled(), getEnabledPropertyName());
             }
         } else {
             if (logger.isInfoEnabled()) {
-                logger.info("The {} is disabled, if it needs to be enabled[defalt : '{}'], please set the property '{}' to 'true' .",
+                logger.info("The {} is disabled, if it needs to be enabled[default : '{}'], please set the property '{}' to 'true' .",
                         currentClass, getDefaultEnabled(), getEnabledPropertyName());
             }
         }

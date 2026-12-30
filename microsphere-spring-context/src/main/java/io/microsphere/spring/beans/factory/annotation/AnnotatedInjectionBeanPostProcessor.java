@@ -510,7 +510,7 @@ public class AnnotatedInjectionBeanPostProcessor extends InstantiationAwareBeanP
      * Get {@link AnnotationAttributes}
      *
      * @param annotatedElement {@link AnnotatedElement the annotated element}
-     * @param annotationType   the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType   the {@link Class type} of {@link Annotation annotation}
      * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
      */
     protected final AnnotationAttributes doGetAnnotationAttributes(AnnotatedElement annotatedElement, Class<? extends Annotation> annotationType) {
