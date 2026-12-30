@@ -71,7 +71,7 @@ public abstract class WebMvcUtils implements Utils {
      * from the Servlet HTTP request thread {@link ThreadLocal} is obtained from {@link InheritableThreadLocal} and
      * can be obtained in the child thread.
      *
-     * @return <code>null<code> returns the current {@link HttpServletRequest} object.
+     * @return the current {@link HttpServletRequest} object, or <code>null</code> if unavailable.
      */
     @Nullable
     public static HttpServletRequest getHttpServletRequest() throws IllegalStateException {
@@ -192,9 +192,9 @@ public abstract class WebMvcUtils implements Utils {
      *
      * @param method Handler {@link Method}
      * @param <T>    {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null<code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
      */
-    @Nonnull
+    @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(Method method) {
         return getHandlerMethodRequestBodyArgument(getHttpServletRequest(), method);
     }
@@ -205,9 +205,9 @@ public abstract class WebMvcUtils implements Utils {
      * @param request {@link HttpServletRequest}
      * @param method  Handler {@link Method}
      * @param <T>     {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null<code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
      */
-    @Nonnull
+    @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(HttpServletRequest request, Method method) {
         return RequestAttributesUtils.getHandlerMethodRequestBodyArgument(new ServletWebRequest(request), method);
     }
@@ -312,7 +312,7 @@ public abstract class WebMvcUtils implements Utils {
     }
 
     /**
-     * Sets {@link ServletContext#setInitParameter(String, String) ServletContext Intialized Parameters}
+     * Sets {@link ServletContext#setInitParameter(String, String) ServletContext Initialized Parameters}
      *
      * @param servletContext  {@link ServletContext}
      * @param parameterName   the name of init parameter
