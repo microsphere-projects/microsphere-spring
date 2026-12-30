@@ -100,10 +100,13 @@ public abstract class SpringTestUtils {
         context.refresh();
         try {
             consumer.accept(context, context.getEnvironment());
+        } catch (RuntimeException | Error e) {
+            throw e;
         } catch (Throwable e) {
             throw new RuntimeException(e);
+        } finally {
+            context.close();
         }
-        context.close();
     }
 
     private SpringTestUtils() {
