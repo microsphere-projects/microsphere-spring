@@ -31,6 +31,7 @@ import static io.microsphere.collection.ListUtils.newLinkedList;
 import static io.microsphere.logging.LoggerFactory.getLogger;
 import static io.microsphere.spring.beans.BeanUtils.getSortedBeans;
 import static io.microsphere.spring.core.io.support.SpringFactoriesLoaderUtils.loadFactories;
+import static io.microsphere.spring.web.event.WebEventPublisher.DEFAULT_PHASE;
 import static io.microsphere.util.Assert.assertNotNull;
 import static org.springframework.core.annotation.AnnotationAwareOrderComparator.sort;
 
@@ -57,7 +58,7 @@ public class WebEndpointMappingRegistrar extends AbstractSmartLifecycle {
         assertNotNull(context, () -> "ApplicationContext must not be null");
         this.context = context;
         // Mark sure earlier than WebEventPublisher
-        setPhase(WebEventPublisher.DEFAULT_PHASE - 10);
+        setPhase(DEFAULT_PHASE - 10);
     }
 
     @Override

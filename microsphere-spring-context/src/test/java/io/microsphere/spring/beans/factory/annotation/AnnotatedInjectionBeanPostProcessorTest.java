@@ -29,7 +29,6 @@ import org.springframework.cglib.proxy.Enhancer;
 import org.springframework.cglib.proxy.MethodInterceptor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Import;
-import org.springframework.core.Ordered;
 import org.springframework.core.env.Environment;
 import org.springframework.test.context.ContextConfiguration;
 import org.springframework.test.context.junit.jupiter.SpringExtension;
@@ -44,6 +43,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.springframework.core.Ordered.LOWEST_PRECEDENCE;
 
 /**
  * {@link AnnotatedInjectionBeanPostProcessor} Test
@@ -93,7 +93,7 @@ class AnnotatedInjectionBeanPostProcessorTest {
 
         assertEquals(1, processor.getAnnotationTypes().size());
         assertTrue(processor.getAnnotationTypes().contains(Referenced.class));
-        assertEquals(Ordered.LOWEST_PRECEDENCE - 3, processor.getOrder());
+        assertEquals(LOWEST_PRECEDENCE - 3, processor.getOrder());
     }
 
     @Test

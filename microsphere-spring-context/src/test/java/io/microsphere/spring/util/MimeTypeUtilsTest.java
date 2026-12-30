@@ -109,8 +109,8 @@ class MimeTypeUtilsTest {
         assertEquals(0, comparator.compare(audioType, textType));
         assertEquals(0, comparator.compare(textType, audioType));
 
-        MimeType withOneParam = MimeType.valueOf("application/json;version=1");
-        MimeType withTwoParams = MimeType.valueOf("application/json;version=1;charset=utf-8");
+        MimeType withOneParam = valueOf("application/json;version=1");
+        MimeType withTwoParams = valueOf("application/json;version=1;charset=utf-8");
         assertEquals(1, comparator.compare(withOneParam, withTwoParams));
         assertEquals(-1, comparator.compare(withTwoParams, withOneParam));
     }

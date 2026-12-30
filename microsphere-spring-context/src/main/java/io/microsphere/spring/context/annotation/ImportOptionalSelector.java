@@ -23,9 +23,9 @@ import org.springframework.core.type.AnnotationMetadata;
 
 import java.util.Objects;
 import java.util.Set;
-import java.util.stream.Stream;
 
 import static io.microsphere.util.ClassLoaderUtils.resolveClass;
+import static java.util.stream.Stream.of;
 
 /**
  * The {@link ImportSelector} implementation for {@link ImportOptional @ImportOptional}.
@@ -42,7 +42,7 @@ class ImportOptionalSelector extends AnnotatedBeanCapableImportSelector<ImportOp
     protected void selectImports(AnnotationMetadata metadata, ResolvablePlaceholderAnnotationAttributes<ImportOptional> annotationAttributes,
                                  Set<String> imports) {
         String[] classNames = annotationAttributes.getStringArray("value");
-        Stream.of(classNames)
+        of(classNames)
                 .map(className -> resolveClass(className, getClassLoader()))
                 .filter(Objects::nonNull)
                 .map(Class::getName)

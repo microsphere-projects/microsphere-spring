@@ -40,6 +40,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.springframework.core.convert.support.DefaultConversionService.getSharedInstance;
+import static org.springframework.mock.env.MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME;
 
 /**
  * {@link PropertySourcesUtils} Test
@@ -65,22 +66,22 @@ class PropertySourcesUtilsTest {
 
     @Test
     void testGetPropertySource() {
-        PropertySource propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, PropertySource.class);
+        PropertySource propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, PropertySource.class);
         assertNotNull(propertySource);
 
-        propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, EnumerablePropertySource.class);
+        propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, EnumerablePropertySource.class);
         assertNotNull(propertySource);
 
-        propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, MapPropertySource.class);
+        propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, MapPropertySource.class);
         assertNotNull(propertySource);
 
-        propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, PropertiesPropertySource.class);
+        propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, PropertiesPropertySource.class);
         assertNotNull(propertySource);
 
-        propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, MockPropertySource.class);
+        propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, MockPropertySource.class);
         assertNotNull(propertySource);
 
-        propertySource = getPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, ResourcePropertySource.class);
+        propertySource = getPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME, ResourcePropertySource.class);
         assertNull(propertySource);
 
         propertySource = getPropertySource(environment, "test", ResourcePropertySource.class);
@@ -92,7 +93,7 @@ class PropertySourcesUtilsTest {
 
     @Test
     void testGetMapPropertySource() {
-        PropertySource propertySource = getMapPropertySource(environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME);
+        PropertySource propertySource = getMapPropertySource(environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME);
         assertNotNull(propertySource);
 
         propertySource = getMapPropertySource(environment, "test");
@@ -117,7 +118,7 @@ class PropertySourcesUtilsTest {
     @Test
     void testFindConfiguredPropertySourceName() {
         String propertySourceName = findConfiguredPropertySourceName(environment, "test-key");
-        assertNotNull(propertySourceName, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME);
+        assertNotNull(propertySourceName, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME);
 
         propertySourceName = findConfiguredPropertySourceName(environment, "non-exist-key");
         assertNull(propertySourceName);
@@ -256,7 +257,7 @@ class PropertySourcesUtilsTest {
     @Test
     void testContainsPropertySource() {
         assertTrue(PropertySourcesUtils.containsPropertySource(
-                environment, MockPropertySource.MOCK_PROPERTIES_PROPERTY_SOURCE_NAME));
+                environment, MOCK_PROPERTIES_PROPERTY_SOURCE_NAME));
         assertFalse(PropertySourcesUtils.containsPropertySource(environment, "non-existent-source"));
     }
 

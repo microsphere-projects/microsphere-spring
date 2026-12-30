@@ -19,12 +19,12 @@ package io.microsphere.spring.beans.factory.annotation;
 import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
 
 import javax.annotation.Resource;
-import java.beans.Introspector;
 import java.lang.reflect.Executable;
 import java.lang.reflect.Field;
 import java.lang.reflect.Parameter;
 import java.util.Set;
 
+import static java.beans.Introspector.decapitalize;
 import static org.springframework.util.StringUtils.hasText;
 
 /**
@@ -120,7 +120,7 @@ public class ResourceInjectionPointDependencyResolver extends AnnotatedInjection
             Executable executable = parameter.getDeclaringExecutable();
             String methodName = executable.getName();
             if (methodName.startsWith("set")) {
-                name = Introspector.decapitalize(methodName.substring(3));
+                name = decapitalize(methodName.substring(3));
             }
         }
         return name;

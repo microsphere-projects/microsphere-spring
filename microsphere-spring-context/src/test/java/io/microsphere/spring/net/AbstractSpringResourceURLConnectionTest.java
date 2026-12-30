@@ -22,7 +22,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.net.URLConnection;
 import java.security.AllPermission;
-import java.sql.Date;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
@@ -33,6 +32,7 @@ import static io.microsphere.reflect.FieldUtils.setFieldValue;
 import static java.lang.System.currentTimeMillis;
 import static java.net.URLConnection.getDefaultAllowUserInteraction;
 import static java.net.URLConnection.setDefaultAllowUserInteraction;
+import static java.sql.Date.parse;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.singletonMap;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -346,7 +346,7 @@ public abstract class AbstractSpringResourceURLConnectionTest {
 
         assertEquals(0, urlConnection.getHeaderFieldDate(name, 0));
         urlConnection.addHeader(name, value);
-        assertEquals(Date.parse(value), urlConnection.getHeaderFieldDate(name, 0));
+        assertEquals(parse(value), urlConnection.getHeaderFieldDate(name, 0));
     }
 
     void testGetHeaderFieldKey(AbstractSpringResourceURLConnection urlConnection) {

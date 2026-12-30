@@ -20,13 +20,14 @@ import org.junit.jupiter.api.Test;
 import org.springframework.context.ApplicationEvent;
 import org.springframework.core.ResolvableType;
 
-import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
 import static java.util.Collections.emptyList;
+import static java.util.List.of;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.springframework.core.ResolvableType.forClass;
 
 /**
  * {@link DefaultApplicationEventInterceptorChain} Test
@@ -58,7 +59,7 @@ class DefaultApplicationEventInterceptorChainTest {
         );
 
         TestEvent event = new TestEvent(this);
-        ResolvableType eventType = ResolvableType.forClass(TestEvent.class);
+        ResolvableType eventType = forClass(TestEvent.class);
 
         chain.intercept(event, eventType);
 
@@ -77,11 +78,11 @@ class DefaultApplicationEventInterceptorChainTest {
         };
 
         DefaultApplicationEventInterceptorChain chain = new DefaultApplicationEventInterceptorChain(
-                List.of(interceptor),
+                of(interceptor),
                 (event, type) -> consumerCallCount.incrementAndGet()
         );
 
-        chain.intercept(new TestEvent(this), ResolvableType.forClass(TestEvent.class));
+        chain.intercept(new TestEvent(this), forClass(TestEvent.class));
 
         assertEquals(1, interceptorCallCount.get());
         assertEquals(1, consumerCallCount.get());
@@ -97,11 +98,11 @@ class DefaultApplicationEventInterceptorChainTest {
         };
 
         DefaultApplicationEventInterceptorChain chain = new DefaultApplicationEventInterceptorChain(
-                List.of(blockingInterceptor),
+                of(blockingInterceptor),
                 (event, type) -> consumerCallCount.incrementAndGet()
         );
 
-        chain.intercept(new TestEvent(this), ResolvableType.forClass(TestEvent.class));
+        chain.intercept(new TestEvent(this), forClass(TestEvent.class));
 
         assertEquals(0, consumerCallCount.get());
     }
@@ -120,11 +121,11 @@ class DefaultApplicationEventInterceptorChainTest {
         };
 
         DefaultApplicationEventInterceptorChain chain = new DefaultApplicationEventInterceptorChain(
-                List.of(first, second),
+                of(first, second),
                 (event, type) -> order.append("end")
         );
 
-        chain.intercept(new TestEvent(this), ResolvableType.forClass(TestEvent.class));
+        chain.intercept(new TestEvent(this), forClass(TestEvent.class));
 
         assertEquals("12end", order.toString());
     }

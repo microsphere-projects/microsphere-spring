@@ -20,11 +20,11 @@ import org.junit.jupiter.api.Test;
 import org.springframework.context.ApplicationEvent;
 import org.springframework.context.ApplicationListener;
 
-import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
 import static java.util.Collections.emptyList;
+import static java.util.List.of;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertSame;
 
@@ -78,7 +78,7 @@ class DefaultApplicationListenerInterceptorChainTest {
         };
 
         DefaultApplicationListenerInterceptorChain chain = new DefaultApplicationListenerInterceptorChain(
-                List.of(interceptor),
+                of(interceptor),
                 (listener, event) -> consumerCallCount.incrementAndGet()
         );
 
@@ -100,7 +100,7 @@ class DefaultApplicationListenerInterceptorChainTest {
         };
 
         DefaultApplicationListenerInterceptorChain chain = new DefaultApplicationListenerInterceptorChain(
-                List.of(blockingInterceptor),
+                of(blockingInterceptor),
                 (listener, event) -> consumerCallCount.incrementAndGet()
         );
 
@@ -125,7 +125,7 @@ class DefaultApplicationListenerInterceptorChainTest {
         };
 
         DefaultApplicationListenerInterceptorChain chain = new DefaultApplicationListenerInterceptorChain(
-                List.of(first, second),
+                of(first, second),
                 (listener, event) -> order.append("end")
         );
 

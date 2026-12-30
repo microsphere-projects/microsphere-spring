@@ -27,6 +27,7 @@ import java.util.Set;
 
 import static io.microsphere.spring.core.convert.SpringConverterAdapter.INSTANCE;
 import static io.microsphere.spring.core.convert.SpringConverterAdapter.buildConvertiblePair;
+import static java.util.Optional.of;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -84,7 +85,7 @@ class SpringConverterAdapterTest {
         assertConvert("1", Short.valueOf((short) 1));
         assertConvert("1", Integer.valueOf(1));
         assertConvert("1", Long.valueOf(1));
-        assertConvert("1", Optional.of("1"));
+        assertConvert("1", of("1"));
         assertConvert("1", "1");
     }
 
