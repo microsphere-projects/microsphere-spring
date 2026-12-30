@@ -18,11 +18,11 @@
 package io.microsphere.spring.beans.factory.support;
 
 
-import io.microsphere.spring.beans.BeanUtils;
 import io.microsphere.spring.test.domain.User;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.config.BeanDefinition;
 
+import static io.microsphere.spring.beans.BeanUtils.generateBeanName;
 import static io.microsphere.spring.beans.factory.config.BeanDefinitionUtils.genericBeanDefinition;
 import static io.microsphere.spring.beans.factory.support.GenericBeanNameGenerator.INSTANCE;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -46,6 +46,6 @@ class GenericBeanNameGeneratorTest {
     void asserBeanName(Class<?> beanType) {
         BeanDefinition beanDefinition = genericBeanDefinition(beanType);
         String beanName = INSTANCE.generateBeanName(beanDefinition, null);
-        assertEquals(BeanUtils.generateBeanName(beanType), beanName);
+        assertEquals(generateBeanName(beanType), beanName);
     }
 }

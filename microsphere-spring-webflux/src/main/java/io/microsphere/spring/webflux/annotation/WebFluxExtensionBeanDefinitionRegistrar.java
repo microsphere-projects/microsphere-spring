@@ -39,6 +39,7 @@ import org.springframework.core.type.AnnotationMetadata;
 
 import static io.microsphere.spring.beans.factory.config.BeanDefinitionUtils.genericBeanDefinition;
 import static io.microsphere.spring.beans.factory.support.BeanRegistrar.registerBeanDefinition;
+import static io.microsphere.spring.webflux.method.InterceptingHandlerMethodProcessor.BEAN_NAME;
 import static org.springframework.util.StringUtils.uncapitalize;
 
 /**
@@ -84,7 +85,7 @@ class WebFluxExtensionBeanDefinitionRegistrar extends AnnotatedBeanCapableImport
     private void registerInterceptingHandlerMethodProcessor(AnnotationAttributes annotationAttributes, BeanDefinitionRegistry registry) {
         boolean interceptHandlerMethods = annotationAttributes.getBoolean("interceptHandlerMethods");
         if (interceptHandlerMethods) {
-            String beanName = InterceptingHandlerMethodProcessor.BEAN_NAME;
+            String beanName = BEAN_NAME;
             registerBeanDefinition(registry, beanName, InterceptingHandlerMethodProcessor.class);
         }
         log("@EnableWebFluxExtension.interceptHandlerMethods() = {}", interceptHandlerMethods);

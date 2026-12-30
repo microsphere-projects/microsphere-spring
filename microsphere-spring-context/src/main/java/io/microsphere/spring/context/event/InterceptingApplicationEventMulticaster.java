@@ -30,6 +30,7 @@ import java.util.concurrent.Executor;
 
 import static io.microsphere.spring.beans.BeanUtils.getSortedBeans;
 import static io.microsphere.spring.beans.factory.BeanFactoryUtils.asListableBeanFactory;
+import static org.springframework.core.ResolvableType.forInstance;
 
 /**
  * Intercepting {@link ApplicationEventMulticaster} based on {@link SimpleApplicationEventMulticaster}
@@ -59,7 +60,7 @@ public class InterceptingApplicationEventMulticaster extends SimpleApplicationEv
     }
 
     static ResolvableType resolveDefaultEventType(ApplicationEvent event) {
-        return ResolvableType.forInstance(event);
+        return forInstance(event);
     }
 
     @Override

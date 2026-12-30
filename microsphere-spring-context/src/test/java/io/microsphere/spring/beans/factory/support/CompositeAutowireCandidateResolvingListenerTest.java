@@ -25,6 +25,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import static io.microsphere.collection.ListUtils.newLinkedList;
 import static io.microsphere.reflect.FieldUtils.findField;
 import static java.util.Collections.emptyList;
+import static java.util.List.of;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
@@ -70,7 +71,7 @@ class CompositeAutowireCandidateResolvingListenerTest {
         };
 
         CompositeAutowireCandidateResolvingListener composite =
-                new CompositeAutowireCandidateResolvingListener(List.of(l1, l2));
+                new CompositeAutowireCandidateResolvingListener(of(l1, l2));
 
         DependencyDescriptor descriptor = new DependencyDescriptor(findField(getClass(), "testField"), false);
         composite.suggestedValueResolved(descriptor, "someValue");
@@ -95,7 +96,7 @@ class CompositeAutowireCandidateResolvingListenerTest {
         };
 
         CompositeAutowireCandidateResolvingListener composite =
-                new CompositeAutowireCandidateResolvingListener(List.of(l1, l2));
+                new CompositeAutowireCandidateResolvingListener(of(l1, l2));
 
         DependencyDescriptor descriptor = new DependencyDescriptor(findField(getClass(), "testField"), false);
         composite.lazyProxyResolved(descriptor, "testBean", new Object());
@@ -120,10 +121,10 @@ class CompositeAutowireCandidateResolvingListenerTest {
         };
 
         CompositeAutowireCandidateResolvingListener composite =
-                new CompositeAutowireCandidateResolvingListener(List.of(l1));
+                new CompositeAutowireCandidateResolvingListener(of(l1));
 
         // Add additional listener
-        composite.addListeners(List.of(l2));
+        composite.addListeners(of(l2));
 
         DependencyDescriptor descriptor = new DependencyDescriptor(findField(getClass(), "testField"), false);
         composite.suggestedValueResolved(descriptor, "value");

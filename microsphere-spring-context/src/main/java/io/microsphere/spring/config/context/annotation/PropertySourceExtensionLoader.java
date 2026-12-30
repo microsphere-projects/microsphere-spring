@@ -48,6 +48,7 @@ import static io.microsphere.collection.ListUtils.newArrayList;
 import static io.microsphere.collection.ListUtils.newLinkedList;
 import static io.microsphere.collection.Sets.ofSet;
 import static io.microsphere.spring.config.env.event.PropertySourceChangedEvent.added;
+import static io.microsphere.spring.config.env.event.PropertySourceChangedEvent.removed;
 import static io.microsphere.spring.config.env.event.PropertySourceChangedEvent.replaced;
 import static io.microsphere.text.FormatUtils.format;
 import static io.microsphere.util.ArrayUtils.isEmpty;
@@ -290,7 +291,7 @@ public abstract class PropertySourceExtensionLoader<A extends Annotation, EA ext
             }
         }
         if (removeResourcePropertySource != null) {
-            subEvents.add(PropertySourceChangedEvent.removed(getApplicationContext(), removeResourcePropertySource));
+            subEvents.add(removed(getApplicationContext(), removeResourcePropertySource));
         }
     }
 

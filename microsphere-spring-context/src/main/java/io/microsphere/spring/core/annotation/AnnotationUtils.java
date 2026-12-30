@@ -26,6 +26,7 @@ import static io.microsphere.util.ArrayUtils.EMPTY_STRING_ARRAY;
 import static io.microsphere.util.ArrayUtils.contains;
 import static io.microsphere.util.ArrayUtils.isEmpty;
 import static io.microsphere.util.ObjectUtils.defaultIfNull;
+import static java.lang.annotation.RetentionPolicy.RUNTIME;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.unmodifiableMap;
 import static org.springframework.core.annotation.AnnotatedElementUtils.getMergedAnnotationAttributes;
@@ -76,7 +77,7 @@ public abstract class AnnotationUtils {
 
         RetentionPolicy retentionPolicy = retention.value();
 
-        if (!RetentionPolicy.RUNTIME.equals(retentionPolicy)) {
+        if (!RUNTIME.equals(retentionPolicy)) {
             return emptyMap();
         }
 

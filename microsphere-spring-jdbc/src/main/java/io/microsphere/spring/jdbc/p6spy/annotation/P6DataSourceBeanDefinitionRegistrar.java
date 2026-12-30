@@ -32,6 +32,7 @@ import org.springframework.core.type.AnnotationMetadata;
 
 import java.util.List;
 
+import static com.p6spy.engine.spy.P6ModuleManager.getInstance;
 import static io.microsphere.spring.beans.BeanUtils.getSortedBeans;
 import static io.microsphere.spring.beans.factory.support.BeanRegistrar.registerBeanDefinition;
 
@@ -54,7 +55,7 @@ class P6DataSourceBeanDefinitionRegistrar extends AnnotatedBeanCapableImportBean
     }
 
     private void initP6ModuleManager(ConfigurableListableBeanFactory beanFactory) {
-        P6ModuleManager p6ModuleManager = P6ModuleManager.getInstance();
+        P6ModuleManager p6ModuleManager = getInstance();
         addP6Factory(p6ModuleManager, beanFactory);
         registerP6OptionChangedListenerBeans(p6ModuleManager, beanFactory);
     }

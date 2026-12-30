@@ -23,7 +23,6 @@ import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpMessage;
-import org.springframework.http.HttpMethod;
 import org.springframework.http.HttpRequest;
 import org.springframework.http.InvalidMediaTypeException;
 import org.springframework.http.MediaType;
@@ -53,6 +52,7 @@ import static org.springframework.http.HttpHeaders.CONTENT_LENGTH;
 import static org.springframework.http.HttpHeaders.CONTENT_TYPE;
 import static org.springframework.http.HttpHeaders.ORIGIN;
 import static org.springframework.http.HttpHeaders.TRANSFER_ENCODING;
+import static org.springframework.http.HttpMethod.OPTIONS;
 import static org.springframework.http.MediaType.APPLICATION_OCTET_STREAM;
 import static org.springframework.http.MediaType.parseMediaType;
 import static org.springframework.util.StringUtils.hasLength;
@@ -103,7 +103,7 @@ public abstract class WebRequestUtils {
      */
     public static boolean isPreFlightRequest(@Nonnull NativeWebRequest request) {
         String method = getMethod(request);
-        return (HttpMethod.OPTIONS.matches(method) &&
+        return (OPTIONS.matches(method) &&
                 request.getHeader(ORIGIN) != null &&
                 request.getHeader(ACCESS_CONTROL_REQUEST_METHOD) != null);
     }
