@@ -47,7 +47,6 @@ import java.util.concurrent.CompletionService;
 import java.util.concurrent.ExecutorCompletionService;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Future;
-import java.util.concurrent.TimeUnit;
 import java.util.function.Supplier;
 
 import static io.microsphere.collection.CollectionUtils.isNotEmpty;
@@ -67,6 +66,7 @@ import static java.util.Arrays.asList;
 import static java.util.Collections.emptyList;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.emptySet;
+import static java.util.concurrent.TimeUnit.MILLISECONDS;
 import static org.springframework.core.BridgeMethodResolver.findBridgedMethod;
 import static org.springframework.core.BridgeMethodResolver.isVisibilityBridgeMethodPair;
 import static org.springframework.util.ClassUtils.getMostSpecificMethod;
@@ -227,7 +227,7 @@ public class DefaultBeanDependencyResolver implements BeanDependencyResolver {
     }
 
     private void awaitTasksCompleted() {
-        while (execute(() -> executorService.awaitTermination(10, TimeUnit.MILLISECONDS))) {
+        while (execute(() -> executorService.awaitTermination(10, MILLISECONDS))) {
         }
     }
 

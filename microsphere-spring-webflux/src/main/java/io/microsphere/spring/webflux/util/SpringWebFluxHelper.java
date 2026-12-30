@@ -35,6 +35,7 @@ import java.util.Set;
 
 import static io.microsphere.spring.web.util.SpringWebType.WEB_FLUX;
 import static io.microsphere.spring.web.util.WebScope.REQUEST;
+import static org.springframework.http.ResponseCookie.from;
 import static org.springframework.web.reactive.HandlerMapping.BEST_MATCHING_HANDLER_ATTRIBUTE;
 import static org.springframework.web.reactive.HandlerMapping.BEST_MATCHING_PATTERN_ATTRIBUTE;
 import static org.springframework.web.reactive.HandlerMapping.MATRIX_VARIABLES_ATTRIBUTE;
@@ -150,7 +151,7 @@ public class SpringWebFluxHelper implements SpringWebHelper {
     @Override
     public void addCookie(NativeWebRequest request, String cookieName, String cookieValue) {
         ServerHttpResponse serverHttpResponse = getServerHttpResponse(request);
-        ResponseCookie cookie = ResponseCookie.from(cookieName, cookieValue)
+        ResponseCookie cookie = from(cookieName, cookieValue)
                 .secure(true)
                 .httpOnly(true)
                 .build();

@@ -21,6 +21,7 @@ import org.springframework.stereotype.Component;
 import org.springframework.util.StringValueResolver;
 
 import java.util.Objects;
+import static java.util.Objects.hash;
 
 /**
  * Test Bean
@@ -150,7 +151,7 @@ public class TestBean implements Bean, BeanFactoryAware, BeanClassLoaderAware, E
 
     @Override
     public int hashCode() {
-        return Objects.hash(classLoader, beanFactory, applicationContext, applicationEventPublisher, resolver, environment, messageSource, resourceLoader);
+        return hash(classLoader, beanFactory, applicationContext, applicationEventPublisher, resolver, environment, messageSource, resourceLoader);
     }
 
 }

@@ -35,6 +35,7 @@ import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import static io.microsphere.spring.beans.BeanUtils.isBeanPresent;
+import static io.microsphere.spring.web.method.support.DelegatingHandlerMethodAdvice.BEAN_NAME;
 import static io.microsphere.spring.web.util.RequestContextStrategy.DEFAULT;
 import static io.microsphere.spring.web.util.RequestContextStrategy.INHERITABLE_THREAD_LOCAL;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -84,7 +85,7 @@ public abstract class AbstractEnableWebFluxExtensionTest extends AbstractWebFlux
     void testRegisteredBeans() {
         // From @EnableWebExtension
         assertEquals(this.registerWebEndpointMappings, isBeanPresent(this.context, SimpleWebEndpointMappingRegistry.class));
-        assertEquals(this.interceptHandlerMethods, this.context.containsBean(DelegatingHandlerMethodAdvice.BEAN_NAME));
+        assertEquals(this.interceptHandlerMethods, this.context.containsBean(BEAN_NAME));
         assertEquals(this.publishEvents, isBeanPresent(this.context, WebEventPublisher.class));
         assertEquals(this.registerWebEndpointMappings, isBeanPresent(this.context, WebEndpointMappingRegistrar.class));
 

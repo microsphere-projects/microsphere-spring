@@ -17,7 +17,6 @@
 package io.microsphere.spring.context.event;
 
 import io.microsphere.logging.Logger;
-import io.microsphere.spring.beans.factory.config.NamedBeanHolderComparator;
 import org.springframework.beans.PropertyValues;
 import org.springframework.beans.factory.BeanFactory;
 import org.springframework.beans.factory.config.ConfigurableListableBeanFactory;
@@ -36,6 +35,7 @@ import java.util.function.Consumer;
 import static io.microsphere.collection.ListUtils.newArrayList;
 import static io.microsphere.collection.SetUtils.newLinkedHashSet;
 import static io.microsphere.logging.LoggerFactory.getLogger;
+import static io.microsphere.spring.beans.factory.config.NamedBeanHolderComparator.INSTANCE;
 import static io.microsphere.spring.beans.factory.support.BeanRegistrar.registerFactoryBean;
 import static io.microsphere.spring.beans.factory.support.BeanRegistrar.registerSpringFactoriesBeans;
 import static java.util.Arrays.asList;
@@ -89,7 +89,7 @@ class BeanListeners implements BeanListener {
             NamedBeanHolder<BeanListener> namedListener = new NamedBeanHolder<>(entry.getKey(), entry.getValue());
             namedListeners.add(namedListener);
         }
-        namedListeners.sort(NamedBeanHolderComparator.INSTANCE);
+        namedListeners.sort(INSTANCE);
         return namedListeners;
     }
 
