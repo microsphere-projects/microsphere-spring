@@ -68,5 +68,8 @@ compiler/.gradle/*
 # sonar
 .sonar/
 
+# Workbuddy
+.workbuddy/
+
 # others
 build.txt
