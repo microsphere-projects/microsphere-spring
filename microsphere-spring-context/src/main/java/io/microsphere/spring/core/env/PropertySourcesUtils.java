@@ -45,10 +45,11 @@ public abstract class PropertySourcesUtils implements Utils {
     private static final Logger logger = getLogger(PropertySourcesUtils.class);
 
     /**
-     * The {@link PropertySource#getName() PropertySource name} of {@link org.springframework.boot.SpringApplication#setDefaultProperties Spring Boot default poperties}
+     * The {@link PropertySource#getName() PropertySource name} of Spring Boot default properties
+     * (see {@code org.springframework.boot.SpringApplication#setDefaultProperties})
      *
-     * @see org.springframework.boot.DefaultPropertiesPropertySource#addOrMerge(Map, MutablePropertySources)
-     * @see org.springframework.boot.DefaultPropertiesPropertySource#NAME
+     * @see "org.springframework.boot.DefaultPropertiesPropertySource#addOrMerge(Map, MutablePropertySources)"
+     * @see "org.springframework.boot.DefaultPropertiesPropertySource#NAME"
      */
     public static final String DEFAULT_PROPERTIES_PROPERTY_SOURCE_NAME = "defaultProperties";
 
@@ -63,7 +64,7 @@ public abstract class PropertySourcesUtils implements Utils {
     /**
      * The {@link PropertySource#getName() PropertySource name} of Spring Cloud Bootstrap context
      *
-     * @see org.springframework.cloud.bootstrap.BootstrapApplicationListener#BOOTSTRAP_PROPERTY_SOURCE_NAME
+     * @see "org.springframework.cloud.bootstrap.BootstrapApplicationListener#BOOTSTRAP_PROPERTY_SOURCE_NAME"
      */
     public static final String BOOTSTRAP_PROPERTY_SOURCE_NAME = "bootstrap";
 

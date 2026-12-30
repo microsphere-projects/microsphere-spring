@@ -52,7 +52,8 @@ public class ResolvablePlaceholderAnnotationAttributes<A extends Annotation> ext
      *
      * @param annotation       the source annotation, must not be {@code null}
      * @param propertyResolver the {@link PropertyResolver} used to resolve placeholders in attribute values, may be {@code null}
-     * @example <pre>{@code
+     * <p>Example:</p>
+     * <pre>{@code
      * // Given an annotation instance and a PropertyResolver
      * MyAnnotation annotation = ...;
      * PropertyResolver resolver = ...;
