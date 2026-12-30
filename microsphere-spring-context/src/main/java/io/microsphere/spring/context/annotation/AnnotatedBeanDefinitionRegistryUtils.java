@@ -208,7 +208,7 @@ public abstract class AnnotatedBeanDefinitionRegistryUtils implements Utils {
             for (String scannedBeanName : scannedBeanNames) {
                 BeanDefinition scannedBeanDefinition = registry.getBeanDefinition(scannedBeanName);
                 if (traceEnabled) {
-                    logger.trace("Component [ beab name : '{}' , class : {} ]", scannedBeanName, scannedBeanDefinition.getBeanClassName());
+                    logger.trace("Component [ bean name : '{}' , class : {} ]", scannedBeanName, scannedBeanDefinition.getBeanClassName());
                 }
             }
         }

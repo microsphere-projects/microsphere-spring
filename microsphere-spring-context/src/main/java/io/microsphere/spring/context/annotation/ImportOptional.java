@@ -30,7 +30,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 /**
  * Indicates one or more <em>component classes</em> with names to import, Similar to {@link Import}.
  * <p>
- * The differents between them:
+ * The differences between them:
  * <ul>
  *     <li>{@link ImportOptional} allows one or more component classes is absent in the classpath.
  *     If the target class is not found, it indicates nothing to be imported.

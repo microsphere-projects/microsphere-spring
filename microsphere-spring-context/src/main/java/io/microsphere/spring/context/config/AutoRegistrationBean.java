@@ -36,7 +36,7 @@ import static io.microsphere.text.FormatUtils.format;
 import static org.springframework.beans.factory.config.BeanDefinition.SCOPE_SINGLETON;
 
 /**
- * The marker interface for auto-registration bean, the implemention class will be loaded by {@link SpringFactoriesLoader
+ * The marker interface for auto-registration bean, the implementation class will be loaded by {@link SpringFactoriesLoader
  * Spring Factories SPI}, and then registered into Spring container as bean.
  * <p>
  * All instances of {@link AutoRegistrationBean} must be enabled by {@link EnableAutoRegistrationBean @EnableAutoRegistrationBean}
