@@ -29,7 +29,7 @@ import static io.microsphere.util.StringUtils.isBlank;
 import static org.springframework.util.CollectionUtils.isEmpty;
 
 /**
- * The utilties class for {@link PropertyResolver}
+ * The utilities class for {@link PropertyResolver}
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see PropertyResolver

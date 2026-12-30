@@ -45,7 +45,7 @@ public abstract class PropertySourcesUtils implements Utils {
     private static final Logger logger = getLogger(PropertySourcesUtils.class);
 
     /**
-     * The {@link PropertySource#getName() PropertySource name} of {@link org.springframework.boot.SpringApplication#setDefaultProperties Spring Boot default poperties}
+     * The {@link PropertySource#getName() PropertySource name} of {@link org.springframework.boot.SpringApplication#setDefaultProperties Spring Boot default properties}
      *
      * @see org.springframework.boot.DefaultPropertiesPropertySource#addOrMerge(Map, MutablePropertySources)
      * @see org.springframework.boot.DefaultPropertiesPropertySource#NAME
