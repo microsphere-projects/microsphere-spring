@@ -25,7 +25,7 @@ import org.springframework.core.env.ConfigurableEnvironment;
 
 import static io.microsphere.spring.beans.factory.support.BeanRegistrar.registerBeanDefinition;
 import static io.microsphere.spring.constants.PropertyConstants.DEFAULT_AUTO_REGISTERED_VALUE;
-import static io.microsphere.spring.context.annotation.EnableAutoRegistrationBean.BEANS_AUTO_REGISTERED_PROEPRTY_NAME;
+import static io.microsphere.spring.context.annotation.EnableAutoRegistrationBean.BEANS_AUTO_REGISTERED_PROPERTY_NAME;
 
 /**
  * {@link ApplicationContextInitializer} class for {@link AutoRegistrationBean}
@@ -48,7 +48,7 @@ public class AutoRegistrationBeanInitializer extends ConfigurableApplicationCont
 
     @Override
     public String getEnabledPropertyName() {
-        return BEANS_AUTO_REGISTERED_PROEPRTY_NAME;
+        return BEANS_AUTO_REGISTERED_PROPERTY_NAME;
     }
 
     @Override
