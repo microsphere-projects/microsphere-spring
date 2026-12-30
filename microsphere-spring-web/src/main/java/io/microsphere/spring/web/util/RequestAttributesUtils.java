@@ -120,7 +120,7 @@ public abstract class RequestAttributesUtils {
      *
      * @param method Handler {@link Method}
      * @param <T>    {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null<code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(Method method) {
@@ -133,7 +133,7 @@ public abstract class RequestAttributesUtils {
      * @param requestAttributes {@link RequestAttributes}
      * @param method            Handler {@link Method}
      * @param <T>               {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null<code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(RequestAttributes requestAttributes, Method method) {

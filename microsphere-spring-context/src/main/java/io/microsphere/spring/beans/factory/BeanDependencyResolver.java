@@ -35,7 +35,7 @@ import java.util.Set;
  * </p>
  *
  * <h3>Example Usage</h3>
- * <pre>
+ * <pre>{@code
  * // Assume a custom implementation of BeanDependencyResolver is created
  * BeanDependencyResolver resolver = new CustomDependencyResolver();
  *
@@ -44,7 +44,7 @@ import java.util.Set;
  *
  * // Resolve dependencies for a specific bean
  * Set<String> dependencies = resolver.resolve("myBeanName", mergedBeanDefinition, beanFactory);
- * </pre>
+ * }</pre>
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see #resolve(ConfigurableListableBeanFactory)
