@@ -374,7 +374,7 @@ public abstract class AnnotationUtils {
      * Get the {@link AnnotationAttributes}
      *
      * @param annotatedElement     {@link AnnotatedElement the annotated element}
-     * @param annotationType       the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType       the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
@@ -394,7 +394,7 @@ public abstract class AnnotationUtils {
      * Get the {@link AnnotationAttributes}
      *
      * @param annotatedElement       {@link AnnotatedElement the annotated element}
-     * @param annotationType         the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType         the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver       {@link PropertyResolver} instance, e.g {@link Environment}
      * @param classValuesAsString    whether to turn class references into Strings (or to preserve them as {@link Class} references)
      * @param nestedAnnotationsAsMap whether to turn nested {@link Annotation annotations} into {@link AnnotationAttributes} maps
@@ -423,7 +423,7 @@ public abstract class AnnotationUtils {
      * {@link #getAnnotationAttributes(AnnotatedElement, Class, PropertyResolver, boolean, boolean, String...) normal one}
      *
      * @param annotatedElement     {@link AnnotatedElement the annotated element}
-     * @param annotationType       the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType       the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param tryMergedAnnotation  whether try merged annotation or not
@@ -449,7 +449,7 @@ public abstract class AnnotationUtils {
      * {@link #getAnnotationAttributes(AnnotatedElement, Class, PropertyResolver, boolean, boolean, String...) normal one}
      *
      * @param annotatedElement       {@link AnnotatedElement the annotated element}
-     * @param annotationType         the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType         the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver       {@link PropertyResolver} instance, e.g {@link Environment}
      * @param classValuesAsString    whether to turn Class references into Strings (for
      *                               compatibility with {@link org.springframework.core.type.AnnotationMetadata} or to
@@ -515,7 +515,7 @@ public abstract class AnnotationUtils {
      * Try to get the merged {@link Annotation annotation}
      *
      * @param annotatedElement {@link AnnotatedElement the annotated element}
-     * @param annotationType   the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType   the {@link Class type} of {@link Annotation annotation}
      * @return <code>null</code> If not found
      */
     @Nullable
@@ -528,7 +528,7 @@ public abstract class AnnotationUtils {
      * Try to get the merged {@link Annotation annotation}
      *
      * @param annotatedElement       {@link AnnotatedElement the annotated element}
-     * @param annotationType         the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType         the {@link Class type} of {@link Annotation annotation}
      * @param classValuesAsString    whether to turn Class references into Strings (for
      *                               compatibility with {@link org.springframework.core.type.AnnotationMetadata} or to
      *                               preserve them as Class references
@@ -552,7 +552,7 @@ public abstract class AnnotationUtils {
      * Try to get {@link AnnotationAttributes the annotation attributes} after merging and resolving the placeholders
      *
      * @param annotatedElement     {@link AnnotatedElement the annotated element}
-     * @param annotationType       the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType       the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
@@ -571,7 +571,7 @@ public abstract class AnnotationUtils {
      * Try to get {@link AnnotationAttributes the annotation attributes} after merging and resolving the placeholders
      *
      * @param annotatedElement       {@link AnnotatedElement the annotated element}
-     * @param annotationType         the {@link Class tyoe} pf {@link Annotation annotation}
+     * @param annotationType         the {@link Class type} of {@link Annotation annotation}
      * @param propertyResolver       {@link PropertyResolver} instance, e.g {@link Environment}
      * @param classValuesAsString    whether to turn Class references into Strings (for
      *                               compatibility with {@link org.springframework.core.type.AnnotationMetadata} or to

@@ -24,7 +24,7 @@ import org.springframework.web.method.HandlerMethod;
 import static io.microsphere.util.ArrayUtils.isEmpty;
 
 /**
- * The utilties class for Spring Web
+ * The utilities class for Spring Web
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see HandlerMethod
