@@ -226,7 +226,7 @@ public class CollectingConfigurationPropertyListener implements PropertyResolver
 
     /**
      * Returns the current placeholder prefix used for property resolution.
-     * Defaults to {@code "${"} unless changed via
+     * Defaults to <code>"${"</code> unless changed via
      * {@link #afterSetPlaceholderPrefix(ConfigurablePropertyResolver, String)}.
      *
      * <h3>Example Usage</h3>

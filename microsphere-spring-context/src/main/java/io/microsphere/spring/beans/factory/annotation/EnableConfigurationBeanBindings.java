@@ -49,7 +49,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
  * @EnableConfigurationBeanBinding(name = "myBean2", value = MyBean2.class)
  * public class MyConfiguration {
  * }
- * }</pre
+ * }</pre>
  *
  * <p>The above example will register two configuration beans with names "myBean1" and "myBean2"
  * bound to their respective classes.</p>
