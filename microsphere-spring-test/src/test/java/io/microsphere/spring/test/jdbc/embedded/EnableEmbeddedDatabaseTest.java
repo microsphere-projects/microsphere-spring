@@ -32,7 +32,7 @@ import java.sql.Statement;
 /**
  * {@link EnableEmbeddedDatabase} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 @ExtendWith(SpringExtension.class)

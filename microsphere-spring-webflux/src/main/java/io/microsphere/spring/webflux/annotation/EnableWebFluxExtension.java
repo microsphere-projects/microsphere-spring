@@ -80,7 +80,7 @@ public @interface EnableWebFluxExtension {
      * Indicate whether The Spring Web registers the instances of {@link WebEndpointMapping}
      * that source from Spring WebMVC, Spring WebFlux or Classical Servlet.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEndpointMapping
      * @see WebEndpointMappingResolver
      * @see WebEndpointMappingRegistry
@@ -92,10 +92,10 @@ public @interface EnableWebFluxExtension {
 
     /**
      * Indicate whether Spring Web {@link HandlerMethod} should be intercepted.
-     * If <code>true</code>, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
+     * If {@code true}, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
      * will be initialized and then be invoked around {@link HandlerMethod} being executed.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see HandlerMethodArgumentInterceptor
      * @see HandlerMethodInterceptor
      */
@@ -110,7 +110,7 @@ public @interface EnableWebFluxExtension {
      *     <li>{@link ServerRequestHandledEvent} after {@link WebHandler#handle(ServerWebExchange) WebHandler was handled}</li>
      * </ul>
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEventPublisher
      * @see WebEndpointMappingsReadyEvent
      * @see HandlerMethodArgumentsResolvedEvent
@@ -157,7 +157,7 @@ public @interface EnableWebFluxExtension {
     /**
      * Indicate that {@link RequestAttributes} stores the {@link MethodParameter argument} of {@link HandlerMethod} that annotated {@link RequestBody}
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see RequestBody
      * @see HandlerMethod
      * @see RequestAttributesUtils#getHandlerMethodRequestBodyArgument(RequestAttributes, HandlerMethod)
@@ -167,7 +167,7 @@ public @interface EnableWebFluxExtension {
     /**
      * Indicate that {@link RequestAttributes} stores the return value of {@link HandlerMethod} before write as the {@link ResponseBody}
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see ResponseBody
      * @see RequestAttributesUtils#getHandlerMethodReturnValue(RequestAttributes, HandlerMethod)
      */
@@ -176,7 +176,7 @@ public @interface EnableWebFluxExtension {
     /**
      * Indicate whether the {@link ReversedProxyHandlerMapping} is enabled or not.
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see ReversedProxyHandlerMapping
      */
     boolean reversedProxyHandlerMapping() default false;

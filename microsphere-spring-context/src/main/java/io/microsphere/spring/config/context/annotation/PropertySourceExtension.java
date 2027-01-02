@@ -159,7 +159,7 @@ public @interface PropertySourceExtension {
      * It indicates the property source is auto-refreshed when the configuration is
      * changed.
      *
-     * @return default value is <code>false</code>
+     * @return default value is {@code false}
      */
     boolean autoRefreshed() default false;
 
@@ -167,7 +167,7 @@ public @interface PropertySourceExtension {
      * Indicates current {@link org.springframework.core.env.PropertySource} is first order or not If specified ,
      * {@link #before()} and {@link #after()} will be ignored, or last order.
      *
-     * @return default value is <code>false</code>
+     * @return default value is {@code false}
      */
     boolean first() default false;
 

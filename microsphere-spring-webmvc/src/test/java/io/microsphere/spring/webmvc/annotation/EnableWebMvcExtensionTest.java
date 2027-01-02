@@ -47,7 +47,7 @@ import org.springframework.web.servlet.function.RouterFunction;
  *     <li>No {@link ReversedProxyHandlerMapping} bean will be registered</li>
  * </ul>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EnableWebMvcExtension
  * @since 1.0.0
  */

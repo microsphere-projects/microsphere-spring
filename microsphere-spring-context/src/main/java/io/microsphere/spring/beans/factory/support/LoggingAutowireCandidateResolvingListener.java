@@ -44,7 +44,7 @@ import static io.microsphere.logging.LoggerFactory.getLogger;
  *
  * <p><strong>Note:</strong> This logger uses trace level logging, which should be enabled in your logging configuration to see these messages.
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see AutowireCandidateResolvingListener
  * @see Logger
  * @since 1.0.0

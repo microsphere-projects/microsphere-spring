@@ -29,7 +29,7 @@ import org.springframework.core.env.Environment;
  *     <li>{@link ConfigurableEnvironment#setDefaultProfiles(String...)}</li>
  * </ul>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConfigurableEnvironment
  * @since 1.0.0
  */

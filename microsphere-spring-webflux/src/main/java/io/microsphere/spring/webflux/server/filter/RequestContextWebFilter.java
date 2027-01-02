@@ -83,8 +83,8 @@ public class RequestContextWebFilter implements WebFilter, Ordered {
     /**
      * Get whether to expose the {@link LocaleContext} and {@link RequestAttributes} into {@link InheritableThreadLocal}.
      *
-     * @return <code>true</code> if the {@link LocaleContext} and {@link RequestAttributes} are exposed into
-     * {@link InheritableThreadLocal}, otherwise, <code>false</code>
+     * @return {@code true} if the {@link LocaleContext} and {@link RequestAttributes} are exposed into
+     * {@link InheritableThreadLocal}, otherwise, {@code false}
      */
     public boolean isThreadContextInheritable() {
         return threadContextInheritable;

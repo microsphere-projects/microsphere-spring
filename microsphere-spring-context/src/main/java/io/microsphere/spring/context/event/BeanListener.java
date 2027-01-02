@@ -71,7 +71,7 @@ public interface BeanListener extends EventListener {
      * Supports the bean to be listened or not
      *
      * @param beanName the name of bean
-     * @return If <code>false</code>, any method of bean lifecycle will not be called
+     * @return If {@code false}, any method of bean lifecycle will not be called
      */
     boolean supports(String beanName);
 

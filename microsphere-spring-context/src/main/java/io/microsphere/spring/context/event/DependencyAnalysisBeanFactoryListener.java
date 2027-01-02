@@ -407,7 +407,7 @@ public class DependencyAnalysisBeanFactoryListener implements BeanFactoryListene
 
     /**
      * @param beanDefinition
-     * @return <code>true</code> if the given {@link BeanDefinition} must be
+     * @return {@code true} if the given {@link BeanDefinition} must be
      * <ul>
      *     <li>non-null</li>
      *     <li>{@link BeanDefinition#isSingleton() singleton}</li>

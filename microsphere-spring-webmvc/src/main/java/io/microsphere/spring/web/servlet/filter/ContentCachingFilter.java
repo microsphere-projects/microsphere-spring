@@ -18,7 +18,7 @@ import static io.microsphere.logging.LoggerFactory.getLogger;
 /**
  * Content Caching {@link Filter}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ContentCachingResponseWrapper
  * @since 1.0.0
  */

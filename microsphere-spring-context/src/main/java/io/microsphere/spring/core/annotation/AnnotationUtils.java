@@ -52,7 +52,7 @@ public abstract class AnnotationUtils {
      * @param method          {@link Method}
      * @param annotationClass {@link Annotation} type
      * @param <A>             {@link Annotation} type
-     * @return If present , return <code>true</code> , or <code>false</code>
+     * @return If present , return {@code true} , or {@code false}
      */
     public static <A extends Annotation> boolean isPresent(Method method, Class<A> annotationClass) {
         return isAnnotationPresent(method, annotationClass);
@@ -378,7 +378,7 @@ public abstract class AnnotationUtils {
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
-     * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
+     * @return the annotation attributes, or {@code null} if the specified annotation is not present
      */
     @Nullable
     public static AnnotationAttributes getAnnotationAttributes(AnnotatedElement annotatedElement,
@@ -400,7 +400,7 @@ public abstract class AnnotationUtils {
      * @param nestedAnnotationsAsMap whether to turn nested {@link Annotation annotations} into {@link AnnotationAttributes} maps
      * @param ignoreDefaultValue     whether ignore default value or not
      * @param ignoreAttributeNames   the attribute names of annotation should be ignored
-     * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
+     * @return the annotation attributes, or {@code null} if the specified annotation is not present
      */
     @Nullable
     public static AnnotationAttributes getAnnotationAttributes(AnnotatedElement annotatedElement,
@@ -416,7 +416,7 @@ public abstract class AnnotationUtils {
     }
 
     /**
-     * Get the {@link AnnotationAttributes}, if the argument <code>tryMergedAnnotation</code> is <code>true</code>,
+     * Get the {@link AnnotationAttributes}, if the argument {@code tryMergedAnnotation} is {@code true},
      * the {@link AnnotationAttributes} will be got from
      * {@link #tryGetMergedAnnotationAttributes(AnnotatedElement, Class, PropertyResolver, boolean, String...) merged annotation} first,
      * if failed, and then to get from
@@ -428,7 +428,7 @@ public abstract class AnnotationUtils {
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param tryMergedAnnotation  whether try merged annotation or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
-     * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
+     * @return the annotation attributes, or {@code null} if the specified annotation is not present
      */
     @Nullable
     public static AnnotationAttributes getAnnotationAttributes(AnnotatedElement annotatedElement,
@@ -442,7 +442,7 @@ public abstract class AnnotationUtils {
     }
 
     /**
-     * Get the {@link AnnotationAttributes}, if the argument <code>tryMergedAnnotation</code> is <code>true</code>,
+     * Get the {@link AnnotationAttributes}, if the argument {@code tryMergedAnnotation} is {@code true},
      * the {@link AnnotationAttributes} will be got from
      * {@link #tryGetMergedAnnotationAttributes(AnnotatedElement, Class, PropertyResolver, boolean, String...) merged annotation} first,
      * if failed, and then to get from
@@ -461,7 +461,7 @@ public abstract class AnnotationUtils {
      * @param ignoreDefaultValue     whether ignore default value or not
      * @param tryMergedAnnotation    whether try merged annotation or not
      * @param ignoreAttributeNames   the attribute names of annotation should be ignored
-     * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
+     * @return the annotation attributes, or {@code null} if the specified annotation is not present
      */
     public static AnnotationAttributes getAnnotationAttributes(AnnotatedElement annotatedElement,
                                                                Class<? extends Annotation> annotationType,
@@ -516,7 +516,7 @@ public abstract class AnnotationUtils {
      *
      * @param annotatedElement {@link AnnotatedElement the annotated element}
      * @param annotationType   the {@link Class type} of {@link Annotation annotation}
-     * @return <code>null</code> If not found
+     * @return {@code null} If not found
      */
     @Nullable
     public static Annotation tryGetMergedAnnotation(AnnotatedElement annotatedElement,
@@ -536,7 +536,7 @@ public abstract class AnnotationUtils {
      *                               {@link AnnotationAttributes} maps (for compatibility with
      *                               {@link org.springframework.core.type.AnnotationMetadata} or to preserve them as
      *                               Annotation instances
-     * @return <code>null</code> If not found
+     * @return {@code null} If not found
      */
     @Nullable
     public static Annotation tryGetMergedAnnotation(AnnotatedElement annotatedElement,
@@ -556,7 +556,7 @@ public abstract class AnnotationUtils {
      * @param propertyResolver     {@link PropertyResolver} instance, e.g {@link Environment}
      * @param ignoreDefaultValue   whether ignore default value or not
      * @param ignoreAttributeNames the attribute names of annotation should be ignored
-     * @return If the specified annotation type is not found, return <code>null</code>
+     * @return If the specified annotation type is not found, return {@code null}
      */
     public static AnnotationAttributes tryGetMergedAnnotationAttributes(AnnotatedElement annotatedElement,
                                                                         Class<? extends Annotation> annotationType,
@@ -582,7 +582,7 @@ public abstract class AnnotationUtils {
      *                               Annotation instances
      * @param ignoreDefaultValue     whether ignore default value or not
      * @param ignoreAttributeNames   the attribute names of annotation should be ignored
-     * @return If the specified annotation type is not found, return <code>null</code>
+     * @return If the specified annotation type is not found, return {@code null}
      */
     @Nullable
     public static AnnotationAttributes tryGetMergedAnnotationAttributes(AnnotatedElement annotatedElement,
@@ -602,7 +602,7 @@ public abstract class AnnotationUtils {
      *
      * @param annotationAttributes {@link AnnotationAttributes}
      * @param <A>                  The {@link Class class} of {@link Annotation}
-     * @return <code>null</code> if not found
+     * @return {@code null} if not found
      */
     @Nullable
     public static <A extends Annotation> Class<A> findAnnotationType(AnnotationAttributes annotationAttributes) {

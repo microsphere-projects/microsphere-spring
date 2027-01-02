@@ -88,7 +88,7 @@ public abstract class PropertySourceExtensionLoader<A extends Annotation, EA ext
      * Test the resource value is pattern or not
      *
      * @param resourceValue the {@link String} value presenting resource
-     * @return <code>true</code> if <code>resourceValue</code> is a pattern value
+     * @return {@code true} if {@code resourceValue} is a pattern value
      */
     public abstract boolean isResourcePattern(String resourceValue);
 
@@ -488,7 +488,7 @@ public abstract class PropertySourceExtensionLoader<A extends Annotation, EA ext
 
     /**
      * Configure the {@link ResourcePropertySourcesRefresher} of {@link PropertySource} {@link Resource Resources} when
-     * {@link PropertySourceExtension#autoRefreshed()} is <code>true</code>
+     * {@link PropertySourceExtension#autoRefreshed()} is {@code true}
      *
      * @param extensionAttributes     the {@link PropertySourceExtensionAttributes annotation attributes} of {@link PropertySourceExtension}
      * @param propertySourceResources The sorted list of the resolved {@link Resource resources}
@@ -625,8 +625,8 @@ public abstract class PropertySourceExtensionLoader<A extends Annotation, EA ext
          *
          * @param resourceValue the value of resource declared by {@link PropertySourceExtension#value()}
          * @param resource      the optional {@link PropertySource PropertySources'} {@link Resource}.
-         *                      If <code>resource</code> is <code>null</code>, it indicates the resource is not specified,
-         *                      the actual resource(s) will be resolved by the <code>resourceValue</code>, or refreshes
+         *                      If {@code resource} is {@code null}, it indicates the resource is not specified,
+         *                      the actual resource(s) will be resolved by the {@code resourceValue}, or refreshes
          *                      the {@link PropertySources PropertySources} from the specified {@link Resource}
          * @throws Throwable any error occurs
          */

@@ -87,7 +87,7 @@ public @interface EnableWebMvcExtension {
      * Indicate whether The Spring Web registers the instances of {@link WebEndpointMapping}
      * that source from Spring WebMVC, Spring WebFlux or Classical Servlet.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEndpointMapping
      * @see WebEndpointMappingResolver
      * @see WebEndpointMappingRegistry
@@ -99,10 +99,10 @@ public @interface EnableWebMvcExtension {
 
     /**
      * Indicate whether Spring Web {@link HandlerMethod} should be intercepted.
-     * If <code>true</code>, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
+     * If {@code true}, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
      * will be initialized and then be invoked around {@link HandlerMethod} being executed.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see HandlerMethodArgumentInterceptor
      * @see HandlerMethodInterceptor
      */
@@ -116,7 +116,7 @@ public @interface EnableWebMvcExtension {
      *     <li>{@link WebEndpointMappingsReadyEvent}({@link EnableWebExtension#registerWebEndpointMappings() if enabled})</li>
      * </ul>
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEventPublisher
      * @see WebEndpointMappingsReadyEvent
      * @see HandlerMethodArgumentsResolvedEvent
@@ -140,9 +140,9 @@ public @interface EnableWebMvcExtension {
 
     /**
      * Indicate whether the {@link InterceptorRegistry} registers the beans of {@link HandlerInterceptor}.
-     * If it specifies <code>true</code>, {@link #handlerInterceptors()} method will not work anymore.
+     * If it specifies {@code true}, {@link #handlerInterceptors()} method will not work anymore.
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see WebMvcConfigurer#addInterceptors(InterceptorRegistry)
      * @see InterceptorRegistry
      */
@@ -152,9 +152,9 @@ public @interface EnableWebMvcExtension {
      * Specify {@link HandlerInterceptor} types or its inherited types as Spring beans and then register into
      * {@link InterceptorRegistry}.
      * <p>
-     * If {@link #registerHandlerInterceptors()} is <code>true</code>, specified types will be ignored.
+     * If {@link #registerHandlerInterceptors()} is {@code true}, specified types will be ignored.
      *
-     * @return <code>null</code> as default
+     * @return {@code null} as default
      * @see WebMvcConfigurer#addInterceptors(InterceptorRegistry)
      * @see InterceptorRegistry
      */
@@ -184,7 +184,7 @@ public @interface EnableWebMvcExtension {
     /**
      * Indicate that {@link RequestAttributes} stores the {@link MethodParameter argument} of {@link HandlerMethod} that annotated {@link RequestBody}
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see RequestBody
      * @see StoringRequestBodyArgumentAdvice
      * @see HandlerMethod
@@ -196,7 +196,7 @@ public @interface EnableWebMvcExtension {
     /**
      * Indicate that {@link RequestAttributes} stores the return value of {@link HandlerMethod} before write as the {@link ResponseBody}
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see ResponseBody
      * @see WebMvcUtils#getHandlerMethodReturnValue(HttpServletRequest, Method)
      * @see RequestAttributesUtils#getHandlerMethodReturnValue(RequestAttributes, HandlerMethod)
@@ -206,7 +206,7 @@ public @interface EnableWebMvcExtension {
     /**
      * Indicate whether the {@link ReversedProxyHandlerMapping} is enabled or not.
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      * @see ReversedProxyHandlerMapping
      */
     boolean reversedProxyHandlerMapping() default false;

@@ -71,7 +71,7 @@ import static java.lang.Integer.parseInt;
  * repository.destroy();
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConfigurationProperty
  * @since 1.0.0
  */
@@ -129,7 +129,7 @@ public class ConfigurationPropertyRepository implements EnvironmentAware, Initia
      * Get a {@link ConfigurationProperty} instance by name
      *
      * @param name {@link ConfigurationProperty#getName() the name of ConfigurationProperty}
-     * @return <code>null</code> if not found
+     * @return {@code null} if not found
      */
     public ConfigurationProperty get(String name) {
         Map<String, ConfigurationProperty> repository = getRepository();
@@ -140,7 +140,7 @@ public class ConfigurationPropertyRepository implements EnvironmentAware, Initia
      * Determine whether the repository contains the specified name
      *
      * @param name {@link ConfigurationProperty#getName() the name of ConfigurationProperty}
-     * @return <code>true</code> if contains, otherwise <code>false</code>
+     * @return {@code true} if contains, otherwise {@code false}
      */
     public boolean contains(String name) {
         Map<String, ConfigurationProperty> repository = getRepository();
@@ -162,7 +162,7 @@ public class ConfigurationPropertyRepository implements EnvironmentAware, Initia
     /**
      * Get all {@link ConfigurationProperty} instances
      *
-     * @return never <code>null</code>
+     * @return never {@code null}
      */
     public Collection<ConfigurationProperty> getAll() {
         Map<String, ConfigurationProperty> repository = getRepository();

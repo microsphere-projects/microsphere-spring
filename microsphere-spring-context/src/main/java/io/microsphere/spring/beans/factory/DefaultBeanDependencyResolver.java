@@ -666,7 +666,7 @@ public class DefaultBeanDependencyResolver implements BeanDependencyResolver {
      * </ul>
      *
      * @param beanDefinition
-     * @return <code>true</code> if the given {@link BeanDefinition} must be
+     * @return {@code true} if the given {@link BeanDefinition} must be
      */
     private RootBeanDefinition getEligibleBeanDefinition(BeanDefinition beanDefinition) {
         if (beanDefinition != null && !beanDefinition.isAbstract() && beanDefinition.isSingleton()

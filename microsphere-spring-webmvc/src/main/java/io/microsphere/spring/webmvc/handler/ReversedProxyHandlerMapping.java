@@ -140,7 +140,7 @@ public class ReversedProxyHandlerMapping extends AbstractHandlerMapping implemen
      * @param handlerMapping {@link RequestMappingHandlerMapping}
      * @param handler        {@link HandlerMethod}
      * @param request        {@link HttpServletRequest}
-     * @return {@link HandlerExecutionChain} if invoke successfully, or <code>null</code>
+     * @return {@link HandlerExecutionChain} if invoke successfully, or {@code null}
      */
     HandlerExecutionChain invokeGetHandlerExecutionChain(AbstractHandlerMapping handlerMapping, Object handler, HttpServletRequest request) {
         HandlerExecutionChain handlerExecutionChain = null;

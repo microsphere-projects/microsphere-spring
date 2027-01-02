@@ -45,7 +45,7 @@ import static org.springframework.web.servlet.support.RequestContextUtils.findWe
 /**
  * Spring Web MVC Utilities Class
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public abstract class WebMvcUtils implements Utils {
@@ -71,7 +71,7 @@ public abstract class WebMvcUtils implements Utils {
      * from the Servlet HTTP request thread {@link ThreadLocal} is obtained from {@link InheritableThreadLocal} and
      * can be obtained in the child thread.
      *
-     * @return the current {@link HttpServletRequest} object, or <code>null</code> if unavailable.
+     * @return the current {@link HttpServletRequest} object, or {@code null} if unavailable.
      */
     @Nullable
     public static HttpServletRequest getHttpServletRequest() throws IllegalStateException {
@@ -167,7 +167,7 @@ public abstract class WebMvcUtils implements Utils {
      *
      * @param handlerMethod {@link HandlerMethod}
      * @param <T>           {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} Method parameters if present, otherwise，<code>null</code>
+     * @return {@link RequestBody @RequestBody} Method parameters if present, otherwise，{@code null}
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(HandlerMethod handlerMethod) {
@@ -180,7 +180,7 @@ public abstract class WebMvcUtils implements Utils {
      * @param request       {@link HttpServletRequest}
      * @param handlerMethod {@link HandlerMethod}
      * @param <T>           {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} Method parameters if present, otherwise，<code>null</code>
+     * @return {@link RequestBody @RequestBody} Method parameters if present, otherwise，{@code null}
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(HttpServletRequest request, HandlerMethod handlerMethod) {
@@ -192,7 +192,7 @@ public abstract class WebMvcUtils implements Utils {
      *
      * @param method Handler {@link Method}
      * @param <T>    {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise {@code null}
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(Method method) {
@@ -205,7 +205,7 @@ public abstract class WebMvcUtils implements Utils {
      * @param request {@link HttpServletRequest}
      * @param method  Handler {@link Method}
      * @param <T>     {@link RequestBody @RequestBody} Method parameter Types
-     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise <code>null</code>
+     * @return {@link RequestBody @RequestBody} method parameter if present, otherwise {@code null}
      */
     @Nullable
     public static <T> T getHandlerMethodRequestBodyArgument(HttpServletRequest request, Method method) {
@@ -305,7 +305,7 @@ public abstract class WebMvcUtils implements Utils {
      * Determine whether the Bean Type is present annotated by {@link ControllerAdvice}
      *
      * @param beanType Bean Type
-     * @return If {@link ControllerAdvice} bean type is present , return <code>true</code> , or <code>false</code>.
+     * @return If {@link ControllerAdvice} bean type is present , return {@code true} , or {@code false}.
      */
     public static boolean isControllerAdviceBeanType(Class<?> beanType) {
         return findAnnotation(beanType, ControllerAdvice.class) != null;
@@ -375,7 +375,7 @@ public abstract class WebMvcUtils implements Utils {
      * Is page render request
      *
      * @param modelAndView {@link ModelAndView}
-     * @return If current request is for page render , return <code>true</code> , or <code>false</code>.
+     * @return If current request is for page render , return {@code true} , or {@code false}.
      */
     public static boolean isPageRenderRequest(ModelAndView modelAndView) {
         if (modelAndView != null) {

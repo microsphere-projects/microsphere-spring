@@ -87,7 +87,7 @@ public abstract class WebRequestUtils {
      * Get the HTTP method of the current request.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the HTTP method if found, otherwise <code>null</code>
+     * @return the HTTP method if found, otherwise {@code null}
      * @see HttpServletRequest#getMethod()
      * @see HttpRequest#getMethod()
      */
@@ -149,7 +149,7 @@ public abstract class WebRequestUtils {
      *
      * @param request    the {@link NativeWebRequest}
      * @param headerName the name of header
-     * @return the header value if found, otherwise <code>null</code>
+     * @return the header value if found, otherwise {@code null}
      * @see jakarta.servlet.http.HttpServletRequest#getHeader(String)
      * @see HttpMessage#getHeaders()
      * @see HttpHeaders#getFirst(String)
@@ -164,7 +164,7 @@ public abstract class WebRequestUtils {
      *
      * @param request    the {@link NativeWebRequest}
      * @param headerName the name of header
-     * @return the header values if found, otherwise <code>null</code>
+     * @return the header values if found, otherwise {@code null}
      * @see jakarta.servlet.http.HttpServletRequest#getHeaders(String)
      * @see HttpMessage#getHeaders()
      * @see HttpHeaders#get(Object)
@@ -208,7 +208,7 @@ public abstract class WebRequestUtils {
      *
      * @param request    the {@link NativeWebRequest}
      * @param cookieName the name of Cookie
-     * @return the cookie value if found, otherwise <code>null</code>
+     * @return the cookie value if found, otherwise {@code null}
      */
     @Nullable
     public static String getCookieValue(@Nonnull NativeWebRequest request, String cookieName) {
@@ -252,7 +252,7 @@ public abstract class WebRequestUtils {
      * Get the mapped handler for the best matching pattern.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the mapped handler for the best matching pattern if found, otherwise <code>null</code>
+     * @return the mapped handler for the best matching pattern if found, otherwise {@code null}
      * @see HandlerMethod
      * @see org.springframework.web.servlet.function.RouterFunction
      * @see org.springframework.web.reactive.function.server.RouterFunction
@@ -272,7 +272,7 @@ public abstract class WebRequestUtils {
      * (typically within the DispatcherServlet's mapping) else.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the path within handler mapping if found, otherwise <code>null</code>
+     * @return the path within handler mapping if found, otherwise {@code null}
      * @see org.springframework.web.servlet.handler.AbstractUrlHandlerMapping#exposePathWithinMapping
      * @see org.springframework.web.reactive.handler.AbstractUrlHandlerMapping#lookupHandler
      * @see org.springframework.web.servlet.HandlerMapping#PATH_WITHIN_HANDLER_MAPPING_ATTRIBUTE
@@ -288,7 +288,7 @@ public abstract class WebRequestUtils {
      * Get the best matching pattern within the handler mapping.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the best matching pattern within the handler mapping if found, otherwise <code>null</code>
+     * @return the best matching pattern within the handler mapping if found, otherwise {@code null}
      * @see RequestMapping#path()
      * @see org.springframework.web.servlet.handler.AbstractUrlHandlerMapping#exposePathWithinMapping
      * @see org.springframework.web.reactive.handler.AbstractUrlHandlerMapping#lookupHandler
@@ -305,7 +305,7 @@ public abstract class WebRequestUtils {
      * Get the URI templates map, mapping variable names to values.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the URI template variables if found, otherwise <code>null</code>
+     * @return the URI template variables if found, otherwise {@code null}
      * @see PathVariable
      * @see org.springframework.web.servlet.handler.AbstractUrlHandlerMapping#exposeUriTemplateVariables
      * @see org.springframework.web.reactive.handler.AbstractUrlHandlerMapping#lookupHandler
@@ -322,7 +322,7 @@ public abstract class WebRequestUtils {
      * Get a map with URI variable names and a corresponding {@link MultiValueMap} of URI matrix variables for each.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the matrix variables if found, otherwise <code>null</code>
+     * @return the matrix variables if found, otherwise {@code null}
      * @see MatrixVariable
      * @see org.springframework.web.servlet.mvc.method.annotation.MatrixVariableMapMethodArgumentResolver#resolveArgument
      * @see org.springframework.web.reactive.result.method.annotation.MatrixVariableMapMethodArgumentResolver#resolveArgumentValue
@@ -339,7 +339,7 @@ public abstract class WebRequestUtils {
      * Get the set of producible MediaTypes applicable to the mapped handler.
      *
      * @param request the {@link NativeWebRequest}
-     * @return the producible media types if found, otherwise <code>null</code>
+     * @return the producible media types if found, otherwise {@code null}
      * @see RequestMapping#produces()
      * @see org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping#handleMatch
      * @see org.springframework.web.reactive.result.method.RequestMappingInfoHandlerMapping#handleMatch

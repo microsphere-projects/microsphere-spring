@@ -32,7 +32,7 @@ import org.springframework.core.io.ResourceLoader;
 /**
  * {@link ConditionContext} for testing
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConditionContext
  * @see Conditional
  * @see Condition

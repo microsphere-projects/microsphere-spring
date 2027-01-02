@@ -11,7 +11,7 @@ import org.springframework.web.servlet.mvc.method.annotation.ResponseBodyAdvice;
  * {@link ResponseBodyAdvice} Adapter Class
  *
  * @param <T> HTTP Response content entity type
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public abstract class ResponseBodyAdviceAdapter<T> implements ResponseBodyAdvice<T> {

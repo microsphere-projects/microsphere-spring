@@ -36,7 +36,7 @@ public abstract class WebUtils implements Utils {
      * Determine whether the specified handler is {@link HandlerMethod}
      *
      * @param handler the specified handler
-     * @return if the specified handler is {@link HandlerMethod}, return <code>true</code>, or <code>false</code>
+     * @return if the specified handler is {@link HandlerMethod}, return {@code true}, or {@code false}
      */
     public static boolean isHandlerMethod(@Nullable Object handler) {
         return handler instanceof HandlerMethod;
@@ -46,7 +46,7 @@ public abstract class WebUtils implements Utils {
      * Determine whether the specified handler is {@link HandlerMethod} and no argument
      *
      * @param handler the specified handler
-     * @return if the specified handler is {@link HandlerMethod} and no argument, return <code>true</code>, or <code>false</code>
+     * @return if the specified handler is {@link HandlerMethod} and no argument, return {@code true}, or {@code false}
      */
     public static boolean isNoArgumentHandlerMethod(@Nullable Object handler) {
         if (isHandlerMethod(handler)) {
@@ -60,7 +60,7 @@ public abstract class WebUtils implements Utils {
      * Determine whether the specified {@link HandlerMethod} is no argument
      *
      * @param handlerMethod the specified {@link HandlerMethod}
-     * @return if the specified {@link HandlerMethod} is no argument, return <code>true</code>, or <code>false</code>
+     * @return if the specified {@link HandlerMethod} is no argument, return {@code true}, or {@code false}
      */
     public static boolean isNoArgumentHandlerMethod(@Nullable HandlerMethod handlerMethod) {
         return handlerMethod == null ? false : isEmpty(handlerMethod.getMethodParameters());

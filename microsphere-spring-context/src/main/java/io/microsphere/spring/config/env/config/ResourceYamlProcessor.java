@@ -48,7 +48,7 @@ import static java.util.Collections.unmodifiableMap;
  * }</pre>
  *
  * <p>
- * This will load the contents of <code>application.yml</code> into a map structure suitable for
+ * This will load the contents of {@code application.yml} into a map structure suitable for
  * configuration purposes.
  * </p>
  *
@@ -64,8 +64,8 @@ import static java.util.Collections.unmodifiableMap;
  * }</pre>
  *
  * <p>
- * In this case, properties from <code>override.yml</code> will override those from
- * <code>application.yml</code> if there are key conflicts.
+ * In this case, properties from {@code override.yml} will override those from
+ * {@code application.yml} if there are key conflicts.
  * </p>
  *
  * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>

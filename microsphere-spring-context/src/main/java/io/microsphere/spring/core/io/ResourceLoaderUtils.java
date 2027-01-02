@@ -33,7 +33,7 @@ import static io.microsphere.util.ShutdownHookUtils.addShutdownHookCallback;
 /**
  * The utilities class for Spring {@link ResourceLoader}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ResourceLoader
  * @since 1.0.0
  */

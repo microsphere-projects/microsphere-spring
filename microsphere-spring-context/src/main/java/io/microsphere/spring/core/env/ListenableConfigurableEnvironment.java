@@ -42,7 +42,7 @@ import static org.springframework.core.annotation.AnnotationAwareOrderComparator
 /**
  * {@link ConfigurableEnvironment} with intercepting features
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ListenableConfigurableEnvironmentInitializer
  * @see EnvironmentListener
  * @see ProfileListener
