@@ -46,7 +46,7 @@ public abstract class HandlerMappingWebEndpointMappingFactory<H, M> extends Abst
      * Constructor with {@link HandlerMapping}
      *
      * @param handlerMapping non-null {@link HandlerMapping} instance
-     * @throws IllegalArgumentException If <code>handlerMapping</code> argument is null
+     * @throws IllegalArgumentException If {@code handlerMapping} argument is null
      */
     public HandlerMappingWebEndpointMappingFactory(@Nonnull HandlerMapping handlerMapping) throws IllegalArgumentException {
         assertNotNull(handlerMapping, () -> "The 'handlerMapping' must not be null");

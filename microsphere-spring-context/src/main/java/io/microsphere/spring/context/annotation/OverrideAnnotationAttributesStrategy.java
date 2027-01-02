@@ -47,7 +47,7 @@ public interface OverrideAnnotationAttributesStrategy {
      * @param originalAttributes the original annotation attributes
      * @param annotationType     the annotation type
      * @param annotationMetadata the annotation metadata
-     * @return <code>null</code> if not override, or the overridden annotation attributes
+     * @return {@code null} if not override, or the overridden annotation attributes
      */
     @Nullable
     AnnotationAttributes override(@Nonnull AnnotationAttributes originalAttributes,

@@ -7,8 +7,8 @@ package io.microsphere.spring.beans.factory.support;
  * mechanism based on the provided prefix, bean name, and configuration class.
  * </p>
  *
- * @author <a href="mailto:15868175516@163.com">qi.li<a/>
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:15868175516@163.com">qi.li</a>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DefaultConfigurationBeanAliasGenerator
  * @see HyphenAliasGenerator
  * @see UnderScoreJoinAliasGenerator
@@ -26,7 +26,7 @@ public interface ConfigurationBeanAliasGenerator {
      * </p>
      *
      * <p><b>Example:</b> Given a prefix of "app", a bean name of "dataSource", and a configuration class
-     * named {@code DatabaseConfig}, this method might return: <code>"appDataSourceDatabaseConfig"</code>.</p>
+     * named {@code DatabaseConfig}, this method might return: {@code "appDataSourceDatabaseConfig"}.</p>
      *
      * @param prefix      the prefix to be used in the alias; may be {@code null} or empty
      * @param beanName    the name of the bean for which the alias is being generated;

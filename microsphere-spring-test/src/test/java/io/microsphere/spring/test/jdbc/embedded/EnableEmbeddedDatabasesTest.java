@@ -34,7 +34,7 @@ import static io.microsphere.spring.test.jdbc.embedded.EmbeddedDatabaseType.H2;
 /**
  * {@link EnableEmbeddedDatabases} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 @ExtendWith(SpringExtension.class)

@@ -18,7 +18,7 @@ import static io.microsphere.spring.webmvc.util.WebMvcUtils.setHandlerMethodRetu
 /**
  * Store {@link HandlerMethod} return value {@link ResponseBodyAdviceAdapter}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 @RestControllerAdvice

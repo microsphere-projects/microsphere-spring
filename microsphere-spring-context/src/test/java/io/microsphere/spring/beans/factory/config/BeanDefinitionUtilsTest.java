@@ -50,7 +50,7 @@ import static org.springframework.beans.factory.config.BeanDefinition.ROLE_INFRA
 /**
  * {@link BeanDefinitionUtils} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see BeanDefinitionUtils
  * @since 1.0.0
  */

@@ -109,7 +109,7 @@ public enum WebServerScope {
      * @param serverWebExchange {@link ServerWebExchange}
      * @param name              the attribute name
      * @param value             the attribute value
-     * @return the previous attribute value if the attribute exists, or <code>null</code>
+     * @return the previous attribute value if the attribute exists, or {@code null}
      */
     public Object setAttribute(@Nonnull ServerWebExchange serverWebExchange, @Nullable String name, @Nullable Object value) {
         if (name == null || value == null) {
@@ -124,7 +124,7 @@ public enum WebServerScope {
      *
      * @param serverWebExchange {@link ServerWebExchange}
      * @param name              the attribute name
-     * @return the removed attribute value if the attribute exists, or <code>null</code>
+     * @return the removed attribute value if the attribute exists, or {@code null}
      */
     public Object removeAttribute(@Nonnull ServerWebExchange serverWebExchange, @Nullable String name) {
         if (name == null) {
@@ -170,7 +170,7 @@ public enum WebServerScope {
      * Get all attribute names in the specified {@link ServerWebExchange}.
      *
      * @param serverWebExchange {@link ServerWebExchange}
-     * @return an array of attribute names, never <code>null</code>
+     * @return an array of attribute names, never {@code null}
      */
     @Nonnull
     public String[] getAttributeNames(@Nonnull ServerWebExchange serverWebExchange) {
@@ -223,7 +223,7 @@ public enum WebServerScope {
      * @param name              the attribute name
      * @param value             the attribute value
      * @param scope             the scope value
-     * @return the previous attribute value if the attribute exists, or <code>null</code>
+     * @return the previous attribute value if the attribute exists, or {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     @Nullable
@@ -238,7 +238,7 @@ public enum WebServerScope {
      * @param serverWebExchange {@link ServerWebExchange} source
      * @param name              the attribute name
      * @param scope             the scope value
-     * @return the removed attribute value if the attribute exists, or <code>null</code>
+     * @return the removed attribute value if the attribute exists, or {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     @Nullable
@@ -252,7 +252,7 @@ public enum WebServerScope {
      *
      * @param serverWebExchange {@link ServerWebExchange} source
      * @param scope             the scope value
-     * @return an array of attribute names, never <code>null</code>
+     * @return an array of attribute names, never {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     public static String[] getAttributeNames(@Nonnull ServerWebExchange serverWebExchange, int scope)

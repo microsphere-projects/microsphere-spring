@@ -31,7 +31,7 @@ public abstract class WebUtils {
      * Is Running below Servlet 3 Container
      *
      * @param servletContext {@link ServletContext}
-     * @return If below , <code>true</code>
+     * @return {@code true} if the container's Servlet version is below 3.0, otherwise {@code false}
      */
     public static boolean isRunningBelowServlet3Container(@Nonnull ServletContext servletContext) {
         return servletContext.getMajorVersion() < 3;
@@ -52,7 +52,7 @@ public abstract class WebUtils {
      * Find the {@link Map map} of {@link FilterRegistration} in specified {@link Filter} {@link Class}
      *
      * @param servletContext {@link ServletContext}
-     * @param filterClass    The {@link Class of class} of {@link Filter}
+     * @param filterClass    the target {@link Filter} type
      * @return the {@link Map map} of {@link ServletRegistration}
      */
     @Nonnull
@@ -66,7 +66,7 @@ public abstract class WebUtils {
      * Find the {@link Map map} of {@link ServletRegistration} in specified {@link Servlet} {@link Class}
      *
      * @param servletContext {@link ServletContext}
-     * @param servletClass   The {@link Class of class} of {@link Servlet}
+     * @param servletClass   the target {@link Servlet} type
      * @return the unmodifiable {@link Map map} of {@link ServletRegistration}
      */
     public static Map<String, ? extends ServletRegistration> findServletRegistrations(
@@ -82,7 +82,7 @@ public abstract class WebUtils {
      * @param registrationsMap the {@link Map map} of {@link Registration}
      * @param targetClass      the target {@link Class}
      * @param <R>              the subtype of {@link Registration}
-     * @return the unmodifiable {@link Map map} of {@link Registration} i
+     * @return the unmodifiable {@link Map} of matching {@link Registration registrations}
      */
     protected static <R extends Registration> Map<String, R> findRegistrations(
             ServletContext servletContext, Map<String, R> registrationsMap, Class<?> targetClass) {

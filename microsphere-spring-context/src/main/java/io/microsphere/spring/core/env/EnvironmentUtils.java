@@ -47,7 +47,7 @@ import static org.springframework.util.StringUtils.hasText;
 /**
  * {@link Environment} Utilities class
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public abstract class EnvironmentUtils implements Utils {
@@ -59,7 +59,7 @@ public abstract class EnvironmentUtils implements Utils {
      *
      * @param environment {@link Environment}
      * @return {@link ConfigurableEnvironment}
-     * @throws IllegalArgumentException If <code>environment</code> argument is not an instance of {@link ConfigurableEnvironment}
+     * @throws IllegalArgumentException If {@code environment} argument is not an instance of {@link ConfigurableEnvironment}
      */
     public static ConfigurableEnvironment asConfigurableEnvironment(Environment environment) throws IllegalArgumentException {
         isInstanceOf(ConfigurableEnvironment.class, environment,
@@ -118,7 +118,7 @@ public abstract class EnvironmentUtils implements Utils {
      * Get the {@link ConversionService} from the specified {@link Environment}
      *
      * @param environment {@link Environment}
-     * @return never <code>null</code>
+     * @return never {@code null}
      */
     @Nonnull
     public static ConversionService getConversionService(Environment environment) {

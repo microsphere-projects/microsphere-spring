@@ -38,7 +38,7 @@ import static io.microsphere.util.ArrayUtils.isEmpty;
 /**
  * The Loader class for {@link DefaultPropertiesPropertySource @DefaultPropertiesPropertySource}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see DefaultPropertiesPropertySource
  * @see ResourcePropertySourceLoader
  * @since 1.0.0

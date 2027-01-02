@@ -79,10 +79,9 @@ public abstract class SpringVersionUtils implements Utils {
      * Get the {@link Version} from the Spring class
      *
      * @param springClassName the Spring class name
-     * @return <code>null</code> of the specified class can't be found by its' name
-     * the "Implementation-Version" attribute is absent in the "META-INF/MANIFEST.MF" resource
-     * @throws NullPointerException     if <code>springClass</code> is <code>null</code>
-     * @throws IllegalArgumentException if the package name of <code>springClass</code> does not start with "org.springframework"
+     * @return the version of the specified Spring class, or {@code null} if the class cannot be found by name
+     * @throws NullPointerException     if {@code springClass} is {@code null}
+     * @throws IllegalArgumentException if the package name of {@code springClass} does not start with "org.springframework"
      * @throws IllegalStateException    if the "Implementation-Version" attribute is absent in the "META-INF/MANIFEST.MF" resource
      */
     @Nullable
@@ -96,8 +95,8 @@ public abstract class SpringVersionUtils implements Utils {
      *
      * @param springClass the Spring class
      * @return non-null
-     * @throws NullPointerException     if <code>springClass</code> is <code>null</code>
-     * @throws IllegalArgumentException if the package name of <code>springClass</code> does not start with "org.springframework"
+     * @throws NullPointerException     if {@code springClass} is {@code null}
+     * @throws IllegalArgumentException if the package name of {@code springClass} does not start with "org.springframework"
      * @throws IllegalStateException    if the "Implementation-Version" attribute is absent in the "META-INF/MANIFEST.MF" resource
      */
     @Nonnull

@@ -29,6 +29,7 @@ import static io.microsphere.collection.SetUtils.newLinkedHashSet;
 import static io.microsphere.logging.LoggerFactory.getLogger;
 import static io.microsphere.util.ArrayUtils.length;
 import static io.microsphere.util.StringUtils.EMPTY_STRING_ARRAY;
+import static java.lang.String.valueOf;
 import static java.util.Collections.emptyMap;
 import static java.util.Collections.unmodifiableMap;
 import static java.util.Collections.unmodifiableSet;
@@ -311,7 +312,7 @@ public abstract class PropertySourcesUtils implements Utils {
         defaultProperties.put(key, value);
         int length = others.length;
         for (int i = 0; i < length; ) {
-            String k = String.valueOf(others[i++]);
+            String k = valueOf(others[i++]);
             Object v = others[i++];
             defaultProperties.put(k, v);
         }
@@ -336,7 +337,7 @@ public abstract class PropertySourcesUtils implements Utils {
      * order one of the Spring {@link PropertySources} is created if specified.
      *
      * @param environment    {@link ConfigurableEnvironment}
-     * @param createIfAbsent <code>true</code> indicates the "default" {@link PropertySource} will be created if absent
+     * @param createIfAbsent {@code true} indicates the "default" {@link PropertySource} will be created if absent
      * @return non-null mutable {@link Map}
      * @see #DEFAULT_PROPERTIES_PROPERTY_SOURCE_NAME
      * @see #getDefaultProperties(ConfigurableEnvironment, boolean)
@@ -370,9 +371,9 @@ public abstract class PropertySourcesUtils implements Utils {
      * is created if specified
      *
      * @param environment    {@link ConfigurableEnvironment}
-     * @param createIfAbsent <code>true</code> indicates the "default" {@link PropertySource} will be created if absent
+     * @param createIfAbsent {@code true} indicates the "default" {@link PropertySource} will be created if absent
      * @return non-null {@link MapPropertySource}
-     * @throws NullPointerException if {@code environment} is <code>null</code>
+     * @throws NullPointerException if {@code environment} is {@code null}
      */
     public static MapPropertySource getDefaultPropertiesPropertySource(ConfigurableEnvironment environment, boolean createIfAbsent) {
         MutablePropertySources propertySources = environment.getPropertySources();
@@ -403,7 +404,7 @@ public abstract class PropertySourcesUtils implements Utils {
      *
      * @param environment        {@link ConfigurableEnvironment}
      * @param propertySourceName {@link PropertySource#getName() the PropertySource name}
-     * @return if contains, return <code>true</code>, otherwise <code>false</code>
+     * @return if contains, return {@code true}, otherwise {@code false}
      */
     public static boolean containsPropertySource(ConfigurableEnvironment environment, String propertySourceName) {
         PropertySources propertySources = environment.getPropertySources();
@@ -414,7 +415,7 @@ public abstract class PropertySourcesUtils implements Utils {
      * Contains the Bootstrap {@link PropertySource} or not
      *
      * @param environment {@link ConfigurableEnvironment}
-     * @return if contains, return <code>true</code>, otherwise <code>false</code>
+     * @return if contains, return {@code true}, otherwise {@code false}
      */
     public static boolean containsBootstrapPropertySource(ConfigurableEnvironment environment) {
         return containsPropertySource(environment, BOOTSTRAP_PROPERTY_SOURCE_NAME);

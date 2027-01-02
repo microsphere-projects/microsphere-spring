@@ -56,7 +56,7 @@ import static org.springframework.core.annotation.AnnotationAwareOrderComparator
  * }
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ListenableAutowireCandidateResolver
  * @see LoggingAutowireCandidateResolvingListener
  * @see AutowireCandidateResolver

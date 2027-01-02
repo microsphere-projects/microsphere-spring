@@ -39,7 +39,7 @@ import org.springframework.core.env.PropertyResolver;
  *     <li>{@link ConfigurablePropertyResolver#setValueSeparator(String)}</li>
  * </ul>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ConfigurablePropertyResolver
  * @since 1.0.0
  */

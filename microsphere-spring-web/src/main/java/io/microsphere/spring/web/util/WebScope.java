@@ -90,7 +90,7 @@ public enum WebScope {
      * @param requestAttributes {@link RequestAttributes}
      * @param name              the attribute name
      * @param value             the attribute value
-     * @return the previous attribute value if the attribute exists, or <code>null</code>
+     * @return the previous attribute value if the attribute exists, or {@code null}
      */
     public Object setAttribute(@Nonnull RequestAttributes requestAttributes, @Nullable String name, @Nullable Object value) {
         if (name == null || value == null) {
@@ -106,7 +106,7 @@ public enum WebScope {
      *
      * @param requestAttributes {@link RequestAttributes}
      * @param name              the attribute name
-     * @return the removed attribute value if the attribute exists, or <code>null</code>
+     * @return the removed attribute value if the attribute exists, or {@code null}
      */
     public Object removeAttribute(@Nonnull RequestAttributes requestAttributes, @Nullable String name) {
         if (name == null) {
@@ -153,7 +153,7 @@ public enum WebScope {
      * Get all attribute names in the specified {@link RequestAttributes}.
      *
      * @param requestAttributes {@link RequestAttributes}
-     * @return an array of attribute names, never <code>null</code>
+     * @return an array of attribute names, never {@code null}
      */
     @Nonnull
     public String[] getAttributeNames(@Nonnull RequestAttributes requestAttributes) {
@@ -227,7 +227,7 @@ public enum WebScope {
      * @param name              the attribute name
      * @param value             the attribute value
      * @param scope             the scope value
-     * @return the previous attribute value if the attribute exists, or <code>null</code>
+     * @return the previous attribute value if the attribute exists, or {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     @Nullable
@@ -242,7 +242,7 @@ public enum WebScope {
      * @param requestAttributes {@link RequestAttributes} source
      * @param name              the attribute name
      * @param scope             the scope value
-     * @return the removed attribute value if the attribute exists, or <code>null</code>
+     * @return the removed attribute value if the attribute exists, or {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     @Nullable
@@ -256,7 +256,7 @@ public enum WebScope {
      *
      * @param requestAttributes {@link RequestAttributes} source
      * @param scope             the scope value
-     * @return an array of attribute names, never <code>null</code>
+     * @return an array of attribute names, never {@code null}
      * @throws IllegalArgumentException if the scope value is not recognized
      */
     public static String[] getAttributeNames(@Nonnull RequestAttributes requestAttributes, int scope)

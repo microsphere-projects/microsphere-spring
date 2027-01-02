@@ -59,7 +59,7 @@ public interface AutoRegistrationBean extends Ordered {
      * Determine whether the auto-registration bean is enabled.
      *
      * @param environment {@link ConfigurableEnvironment}
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see #AUTO_REGISTERED_BEAN_PROPERTY_NAME_PATTERN
      * @see PropertyConstants#DEFAULT_AUTO_REGISTERED_PROPERTY_VALUE
      */

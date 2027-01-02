@@ -108,7 +108,7 @@ public abstract class AnnotatedPropertySourceLoader<A extends Annotation> extend
      *
      * @param attributes {@link AnnotationAttributes}
      * @param metadata   {@link AnnotationMetadata}
-     * @return the attribute value of annotation if the {@link #NAME_ATTRIBUTE_NAME "name"} attribute present, or <code>null</code>
+     * @return the attribute value of annotation if the {@link #NAME_ATTRIBUTE_NAME "name"} attribute present, or {@code null}
      */
     @Nullable
     protected String buildPropertySourceName(AnnotationAttributes attributes, AnnotationMetadata metadata) {

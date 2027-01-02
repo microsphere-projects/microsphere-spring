@@ -24,7 +24,7 @@ import org.springframework.core.io.Resource;
 /**
  * The utilities class for {@link Resource}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see Resource
  * @since 1.0.0
  */
@@ -34,7 +34,7 @@ public abstract class ResourceUtils implements Utils {
      * Determine whether the specified {@link Resource} is a {@linkplain org.springframework.core.io.FileUrlResource}
      *
      * @param resource {@link Resource}
-     * @return <code>true</code> if the specified {@link Resource} is a {@linkplain org.springframework.core.io.FileUrlResource}
+     * @return {@code true} if the specified {@link Resource} is a {@linkplain org.springframework.core.io.FileUrlResource}
      */
     public static boolean isFileUrlResource(Resource resource) {
         return resource instanceof FileUrlResource;
@@ -44,7 +44,7 @@ public abstract class ResourceUtils implements Utils {
      * Determine whether the specified {@link Resource} is a file based {@link Resource}
      *
      * @param resource {@link Resource}
-     * @return <code>true</code> if the specified {@link Resource} is a file system based {@link Resource}
+     * @return {@code true} if the specified {@link Resource} is a file system based {@link Resource}
      */
     public static boolean isFileBasedResource(Resource resource) {
         return resource instanceof FileSystemResource ||

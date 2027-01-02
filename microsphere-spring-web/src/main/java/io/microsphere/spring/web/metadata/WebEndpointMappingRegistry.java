@@ -37,7 +37,7 @@ public interface WebEndpointMappingRegistry {
      * Registers an instance of {@link WebEndpointMapping}
      *
      * @param webEndpointMapping an instance of {@link WebEndpointMapping}
-     * @return <code>true</code> if success, <code>false</code> otherwise
+     * @return {@code true} if success, {@code false} otherwise
      */
     boolean register(WebEndpointMapping webEndpointMapping);
 
@@ -46,7 +46,7 @@ public interface WebEndpointMappingRegistry {
      *
      * @param webEndpointMapping an instance of {@link WebEndpointMapping}
      * @param others             others of {@link WebEndpointMapping}
-     * @return <code>true</code> if success, <code>false</code> otherwise
+     * @return {@code true} if success, {@code false} otherwise
      */
     default int register(WebEndpointMapping webEndpointMapping, WebEndpointMapping... others) {
         int count = 0;

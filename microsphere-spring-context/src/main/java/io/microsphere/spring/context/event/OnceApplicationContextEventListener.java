@@ -55,7 +55,7 @@ import static org.springframework.util.ObjectUtils.nullSafeEquals;
  * </p>
  *
  * @param <E> the specific {@link ApplicationContextEvent} type to listen for
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ApplicationListener
  * @see ApplicationContextEvent
  * @since 1.0.0
@@ -91,7 +91,7 @@ public abstract class OnceApplicationContextEventListener<E extends ApplicationC
      * Is original {@link ApplicationContext} as the event source
      *
      * @param event {@link ApplicationEvent}
-     * @return if original, return <code>true</code>, or <code>false</code>
+     * @return if original, return {@code true}, or {@code false}
      */
     private boolean isOriginalEventSource(ApplicationEvent event) {
 

@@ -66,10 +66,10 @@ public @interface EnableWebExtension {
      * Indicate whether The Spring Web registers the instances of {@link WebEndpointMapping}
      * that source from Spring WebMVC, Spring WebFlux or Classical Servlet.
      * <p>
-     * If <code>true</code>, {@link WebEndpointMappingResolver}, {@link WebEndpointMappingRegistry},
+     * If {@code true}, {@link WebEndpointMappingResolver}, {@link WebEndpointMappingRegistry},
      * {@link WebEndpointMappingFactory} and {@link WebEndpointMappingFilter} beans will be initialized.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEndpointMapping
      * @see WebEndpointMappingResolver
      * @see WebEndpointMappingRegistry
@@ -81,10 +81,10 @@ public @interface EnableWebExtension {
     /**
      * Indicate whether Spring Web {@link HandlerMethod} should be intercepted.
      * <p>
-     * If <code>true</code>, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
+     * If {@code true}, {@link HandlerMethodArgumentInterceptor} and {@link HandlerMethodInterceptor} beans
      * will be initialized and then be invoked around {@link HandlerMethod} being executed.
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see HandlerMethodArgumentInterceptor
      * @see HandlerMethodInterceptor
      */
@@ -97,7 +97,7 @@ public @interface EnableWebExtension {
      *     <li>{@link WebEndpointMappingsReadyEvent}({@link EnableWebExtension#registerWebEndpointMappings() if enabled})</li>
      * </ul>
      *
-     * @return <code>true</code> as default
+     * @return {@code true} as default
      * @see WebEventPublisher
      * @see WebEndpointMappingsReadyEvent
      * @see HandlerMethodArgumentsResolvedEvent

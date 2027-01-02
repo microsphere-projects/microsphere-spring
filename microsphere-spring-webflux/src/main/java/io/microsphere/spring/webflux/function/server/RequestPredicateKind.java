@@ -596,7 +596,7 @@ public enum RequestPredicateKind {
      * Determines whether the given {@link RequestPredicate} matches the current {@link RequestPredicateKind}
      *
      * @param predicate the {@link RequestPredicate}
-     * @return <code>true</code> if matches, or <code>false</code>
+     * @return {@code true} if matches, or {@code false}
      */
     public abstract boolean matches(RequestPredicate predicate);
 
@@ -604,7 +604,7 @@ public enum RequestPredicateKind {
      * Determines whether the given {@code expression} matches the current {@link RequestPredicateKind}
      *
      * @param expression the expression, like : "GET"
-     * @return <code>true</code> if matches, or <code>false</code>
+     * @return {@code true} if matches, or {@code false}
      */
     public abstract boolean matches(@Nullable String expression);
 
@@ -612,7 +612,7 @@ public enum RequestPredicateKind {
      * Builds a {@link RequestPredicate} from the given {@code expression}
      *
      * @param expression the expression, like : "GET"
-     * @return the {@link RequestPredicate} if matches, or <code>null</code>
+     * @return the {@link RequestPredicate} if matches, or {@code null}
      */
     public abstract RequestPredicate predicate(@Nullable String expression);
 
@@ -630,7 +630,7 @@ public enum RequestPredicateKind {
      *   <li>"?name=value" - represents a query parameter predicate</li>
      *   <li>"Accept: application/json" - represents an accept header predicate</li>
      *   <li>"Content-Type: application/json" - represents a content type header predicate</li>
-     *   <li>"(GET && /users)" - represents a compound AND predicate</li>
+     *   <li>{@code (GET && /users)} - represents a compound AND predicate</li>
      *   <li>"(GET || POST)" - represents a compound OR predicate</li>
      *   <li>"!GET" - represents a negated predicate</li>
      * </ul>
@@ -660,7 +660,7 @@ public enum RequestPredicateKind {
     /**
      * Parses the given expression into a {@link RequestPredicate}.
      * <p>
-     * The expression can be a simple predicate like "GET" or a complex one like "(GET && /users)".
+     * The expression can be a simple predicate like "GET" or a complex one like {@code (GET && /users)}.
      * </p>
      * <h3>Example Usage</h3>
      * <ul>
@@ -669,7 +669,7 @@ public enum RequestPredicateKind {
      *   <li>"?name=value" - matches requests with query parameter name=value</li>
      *   <li>"Accept: application/json" - matches requests accepting JSON</li>
      *   <li>"Content-Type: application/json" - matches requests with JSON content type</li>
-     *   <li>"(GET && /users)" - matches GET requests to /users</li>
+     *   <li>{@code (GET && /users)} - matches GET requests to /users</li>
      *   <li>"(GET || POST)" - matches either GET or POST requests</li>
      *   <li>"!GET" - matches all requests except GET</li>
      * </ul>
@@ -721,7 +721,7 @@ public enum RequestPredicateKind {
      *   <li>"?name=value" - represents a query parameter predicate</li>
      *   <li>"Accept: application/json" - represents an accept header predicate</li>
      *   <li>"Content-Type: application/json" - represents a content type header predicate</li>
-     *   <li>"(GET && /users)" - represents a compound AND predicate</li>
+     *   <li>{@code (GET && /users)} - represents a compound AND predicate</li>
      *   <li>"(GET || POST)" - represents a compound OR predicate</li>
      *   <li>"!GET" - represents a negated predicate</li>
      * </ul>

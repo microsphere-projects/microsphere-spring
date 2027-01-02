@@ -150,7 +150,7 @@ public abstract class ApplicationContextUtils implements Utils {
      * @param instance the specified {@link BeanPostProcessor}
      * @return if the specified {@link BeanPostProcessor} is
      * {@link org.springframework.context.support.ApplicationContextAwareProcessor},
-     * return <code>true</code>, or <code>false</code>
+     * return {@code true}, or {@code false}
      */
     public static boolean isApplicationContextAwareProcessor(Object instance) {
         String beanClassName = getTypeName(instance);

@@ -17,7 +17,7 @@ import static io.microsphere.spring.webmvc.util.WebMvcUtils.setHandlerMethodRequ
 /**
  * Store the {@link HandlerMethod} {@link RequestBody} parameter {@link RequestBodyAdvice} implementation
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 @RestControllerAdvice

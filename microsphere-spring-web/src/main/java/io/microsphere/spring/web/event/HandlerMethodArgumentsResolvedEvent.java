@@ -14,7 +14,7 @@ import static io.microsphere.util.Assert.assertNotNull;
 /**
  * {@link HandlerMethod} Arguments Resolved Event
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public class HandlerMethodArgumentsResolvedEvent extends ApplicationEvent {
