@@ -68,7 +68,7 @@ public abstract class BeanFactoryUtils implements Utils {
      * Retrieves a bean of the specified type and name from the given {@link ListableBeanFactory} if it exists.
      * <p>
      * This method checks whether the provided bean name is valid and then attempts to retrieve the corresponding bean.
-     * If no such bean exists or the name is invalid, this method returns <code>null</code>.
+     * If no such bean exists or the name is invalid, this method returns {@code null}.
      * </p>
      *
      * <h3>Example Usage</h3>
@@ -86,10 +86,10 @@ public abstract class BeanFactoryUtils implements Utils {
      * }</pre>
      *
      * @param <T>         The type of the bean to retrieve.
-     * @param beanFactory The target bean factory to retrieve the bean from. Must not be <code>null</code>.
-     * @param beanName    The name of the bean to retrieve. If empty or blank, this method will return <code>null</code>.
-     * @param beanType    The type of the bean to retrieve. Must not be <code>null</code>.
-     * @return The bean instance if present in the bean factory; otherwise, <code>null</code>.
+     * @param beanFactory The target bean factory to retrieve the bean from. Must not be {@code null}.
+     * @param beanName    The name of the bean to retrieve. If empty or blank, this method will return {@code null}.
+     * @param beanType    The type of the bean to retrieve. Must not be {@code null}.
+     * @return The bean instance if present in the bean factory; otherwise, {@code null}.
      */
     @Nullable
     public static <T> T getOptionalBean(ListableBeanFactory beanFactory, String beanName, Class<T> beanType) {
@@ -167,8 +167,8 @@ public abstract class BeanFactoryUtils implements Utils {
      * }</pre>
      *
      * @param beanFactory The object to check. May be {@code null} or any type.
-     * @return <code>true</code> if the object is an instance of {@link DefaultListableBeanFactory};
-     * <code>false</code> otherwise.
+     * @return {@code true} if the object is an instance of {@link DefaultListableBeanFactory};
+     * {@code false} otherwise.
      */
     public static boolean isDefaultListableBeanFactory(Object beanFactory) {
         return beanFactory instanceof DefaultListableBeanFactory;
@@ -195,8 +195,8 @@ public abstract class BeanFactoryUtils implements Utils {
      * }</pre>
      *
      * @param beanFactory The object to check. May be {@code null} or any type.
-     * @return <code>true</code> if the object is an instance of {@link BeanDefinitionRegistry};
-     * <code>false</code> otherwise.
+     * @return {@code true} if the object is an instance of {@link BeanDefinitionRegistry};
+     * {@code false} otherwise.
      */
     public static boolean isBeanDefinitionRegistry(Object beanFactory) {
         return beanFactory instanceof BeanDefinitionRegistry;

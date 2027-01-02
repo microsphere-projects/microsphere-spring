@@ -110,7 +110,7 @@ public @interface EnableConfigurationBeanBinding {
     /**
      * It indicates whether {@link #prefix()} binding to multiple Spring Beans.
      *
-     * @return the default value is <code>false</code>
+     * @return the default value is {@code false}
      * @see #DEFAULT_MULTIPLE
      */
     boolean multiple() default DEFAULT_MULTIPLE;
@@ -121,7 +121,7 @@ public @interface EnableConfigurationBeanBinding {
      * <p>Default is "true". Turn this off to enforce that all bind parameters
      * must have a matching field in the target object.
      *
-     * @return the default value is <code>true</code>
+     * @return the default value is {@code true}
      * @see #DEFAULT_IGNORE_UNKNOWN_FIELDS
      */
     boolean ignoreUnknownFields() default DEFAULT_IGNORE_UNKNOWN_FIELDS;
@@ -132,7 +132,7 @@ public @interface EnableConfigurationBeanBinding {
      * not accessible (for example because of null values in the nested path).
      * <p>Default is "true".
      *
-     * @return the default value is <code>true</code>
+     * @return the default value is {@code true}
      * @see #DEFAULT_IGNORE_INVALID_FIELDS
      */
     boolean ignoreInvalidFields() default DEFAULT_IGNORE_INVALID_FIELDS;

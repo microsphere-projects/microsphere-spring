@@ -82,7 +82,7 @@ import static org.springframework.util.SystemPropertyUtils.PLACEHOLDER_SUFFIX;
  * registerBean(registry, CollectingConfigurationPropertyListener.BEAN_NAME, new CollectingConfigurationPropertyListener());
  * }</pre>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see PropertyResolverListener
  * @see AutowireCandidateResolvingListener
  * @see ConfigurationPropertyRepository
@@ -226,7 +226,7 @@ public class CollectingConfigurationPropertyListener implements PropertyResolver
 
     /**
      * Returns the current placeholder prefix used for property resolution.
-     * Defaults to <code>"${"</code> unless changed via
+     * Defaults to {@code "${"} unless changed via
      * {@link #afterSetPlaceholderPrefix(ConfigurablePropertyResolver, String)}.
      *
      * <h3>Example Usage</h3>

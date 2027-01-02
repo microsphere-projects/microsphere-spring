@@ -94,7 +94,7 @@ public abstract class ConfigurableApplicationContextInitializer implements
      *
      * @param context     the {@link ConfigurableApplicationContext}
      * @param environment the {@link ConfigurableEnvironment}
-     * @return if enabled, return <code>true</code>, or <code>false</code>
+     * @return if enabled, return {@code true}, or {@code false}
      * @see #getEnabledPropertyName()
      * @see #getDefaultEnabled()
      */
@@ -141,7 +141,7 @@ public abstract class ConfigurableApplicationContextInitializer implements
      * Is registered or not
      *
      * @param context the {@link ConfigurableApplicationContext}
-     * @return if registered, return <code>true</code>, or <code>false</code>
+     * @return if registered, return {@code true}, or {@code false}
      */
     protected boolean isRegistered(ConfigurableApplicationContext context) {
         return context.containsBean(getBeanName());

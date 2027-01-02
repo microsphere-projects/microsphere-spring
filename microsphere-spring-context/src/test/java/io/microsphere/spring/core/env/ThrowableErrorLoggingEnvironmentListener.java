@@ -19,7 +19,7 @@ package io.microsphere.spring.core.env;
 /**
  * {@link EnvironmentListener} with random error to be thrown
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EnvironmentListener
  * @since 1.0.0
  */

@@ -42,7 +42,7 @@ public interface WebEndpointMappingFactory<E> {
      *                 <li>{@link org.springframework.web.servlet.mvc.method.RequestMappingInfo}</li>
      *                 <li>{@link org.springframework.web.reactive.result.method.RequestMappingInfo}</li>
      *                 </ul>
-     * @return <code>true</code> if supports, <code>false</code> otherwise
+     * @return {@code true} if supports, {@code false} otherwise
      */
     default boolean supports(E endpoint) {
         return true;
@@ -58,7 +58,7 @@ public interface WebEndpointMappingFactory<E> {
      *                 <li>{@link org.springframework.web.servlet.mvc.method.RequestMappingInfo}</li>
      *                 <li>{@link org.springframework.web.reactive.result.method.RequestMappingInfo}</li>
      *                 </ul>
-     * @return <code>WebEndpointMapping</code> if present
+     * @return {@code WebEndpointMapping} if present
      */
     @Nonnull
     Optional<WebEndpointMapping<E>> create(E endpoint);

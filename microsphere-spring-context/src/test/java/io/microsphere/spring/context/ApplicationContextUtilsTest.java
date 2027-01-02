@@ -42,7 +42,7 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 /**
  * {@link ApplicationContextUtils} Test
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ApplicationContextUtils
  * @since 1.0.0
  */

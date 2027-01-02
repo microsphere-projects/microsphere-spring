@@ -33,7 +33,7 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 /**
  * Enable an embedded database
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 @Target({TYPE, ANNOTATION_TYPE})
@@ -51,7 +51,7 @@ public @interface EnableEmbeddedDatabase {
     /**
      * JDBC connection port
      *
-     * @return if not specified port, return <code>-1</code>
+     * @return if not specified port, return {@code -1}
      */
     int port() default -1;
 

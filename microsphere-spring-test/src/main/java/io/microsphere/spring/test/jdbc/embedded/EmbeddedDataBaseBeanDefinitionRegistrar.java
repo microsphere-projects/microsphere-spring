@@ -40,7 +40,7 @@ import static org.springframework.core.annotation.AnnotationAttributes.fromMap;
 /**
  * Embedded database {@link ImportBeanDefinitionRegistrar}
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see EnableEmbeddedDatabase
  * @since 1.0.0
  */

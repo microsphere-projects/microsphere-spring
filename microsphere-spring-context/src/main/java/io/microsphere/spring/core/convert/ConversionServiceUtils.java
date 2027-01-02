@@ -34,7 +34,7 @@ public abstract class ConversionServiceUtils implements Utils {
     /**
      * Get the shared {@link ConversionService}
      *
-     * @return the shard {@link ConversionService}
+     * @return the shared {@link ConversionService}
      * @see DefaultConversionService#getSharedInstance()
      */
     @Nonnull

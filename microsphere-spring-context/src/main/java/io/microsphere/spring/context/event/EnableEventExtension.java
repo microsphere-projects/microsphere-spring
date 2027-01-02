@@ -73,7 +73,7 @@ public @interface EnableEventExtension {
      *
      * @return {@link InterceptingApplicationEventMulticaster} will be
      * {@link AbstractApplicationContext#initApplicationEventMulticaster() initialized} by the Spring
-     * {@link ApplicationContext} if <code>true</code>. The default value is <code>true</code>.
+     * {@link ApplicationContext} if {@code true}. The default value is {@code true}.
      * @see InterceptingApplicationEventMulticaster
      */
     boolean intercepted() default true;

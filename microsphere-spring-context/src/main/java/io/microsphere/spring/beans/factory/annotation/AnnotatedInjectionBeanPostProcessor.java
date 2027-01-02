@@ -511,7 +511,7 @@ public class AnnotatedInjectionBeanPostProcessor implements SmartInstantiationAw
      *
      * @param annotatedElement {@link AnnotatedElement the annotated element}
      * @param annotationType   the {@link Class type} of {@link Annotation annotation}
-     * @return if <code>annotatedElement</code> can't be found in <code>annotatedElement</code>, return <code>null</code>
+     * @return the annotation attributes, or {@code null} if the specified annotation is not present
      */
     protected final AnnotationAttributes doGetAnnotationAttributes(AnnotatedElement annotatedElement, Class<? extends Annotation> annotationType) {
         return getAnnotationAttributes(annotatedElement, annotationType, getEnvironment(), classValuesAsString, nestedAnnotationsAsMap, ignoreDefaultValue, tryMergedAnnotation);

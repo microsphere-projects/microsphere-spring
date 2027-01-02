@@ -1348,7 +1348,7 @@ public class WebEndpointMapping<E> {
     /**
      * Get the 'negated' status
      *
-     * @return <code>false</code> as default
+     * @return {@code false} as default
      */
     public boolean isNegated() {
         return this.negated;

@@ -129,7 +129,7 @@ public @interface JsonPropertySource {
      * It indicates the property source is auto-refreshed when the configuration is
      * changed.
      *
-     * @return default value is <code>false</code>
+     * @return default value is {@code false}
      */
     @AliasFor(annotation = ResourcePropertySource.class)
     boolean autoRefreshed() default false;
@@ -138,7 +138,7 @@ public @interface JsonPropertySource {
      * Indicates current {@link PropertySource} is first order or not If specified ,
      * {@link #before()} and {@link #after()} will be ignored, or last order.
      *
-     * @return default value is <code>false</code>
+     * @return default value is {@code false}
      */
     @AliasFor(annotation = ResourcePropertySource.class)
     boolean first() default false;

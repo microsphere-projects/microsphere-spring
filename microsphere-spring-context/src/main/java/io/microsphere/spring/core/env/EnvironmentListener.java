@@ -31,7 +31,7 @@ import java.util.Map;
  *     <li>{@link ConfigurableEnvironment#merge(ConfigurableEnvironment)}</li>
  * </ul>
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @see ProfileListener
  * @see PropertyResolverListener
  * @see ConfigurableEnvironment

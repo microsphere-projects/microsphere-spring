@@ -30,7 +30,7 @@ import static org.springframework.util.ReflectionUtils.findMethod;
 /**
  * {@link AnnotatedTypeMetadata} Test Factory
  *
- * @author <a href="mailto:mercyblitz@gmail.com">Mercy<a/>
+ * @author <a href="mailto:mercyblitz@gmail.com">Mercy</a>
  * @since 1.0.0
  */
 public class AnnotatedTypeMetadataTestFactory implements BeanClassLoaderAware {

@@ -39,6 +39,7 @@ import java.util.List;
 import static io.microsphere.spring.test.util.SpringTestUtils.testInSpringContainer;
 import static io.microsphere.spring.webmvc.context.ExclusiveViewResolverApplicationListener.EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME;
 import static io.microsphere.spring.webmvc.util.ViewResolverUtils.BEAN_NAME_VIEW_RESOLVER_BEAN_NAME;
+import static java.lang.System.setProperty;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -117,7 +118,7 @@ class ExclusiveViewResolverApplicationListenerTest {
 
     @Test
     void testOnViewResolverCompositeAvailable() {
-        System.setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, BEAN_NAME_VIEW_RESOLVER_BEAN_NAME);
+        setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, BEAN_NAME_VIEW_RESOLVER_BEAN_NAME);
         testInSpringContainer((context, env) -> {
             assertListener(context);
             assertNotNull(context.getBean(BEAN_NAME_VIEW_RESOLVER_BEAN_NAME));
@@ -126,7 +127,7 @@ class ExclusiveViewResolverApplicationListenerTest {
 
     @Test
     void testOnViewResolverCompositeNotAvailable() {
-        System.setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, BEAN_NAME_VIEW_RESOLVER_BEAN_NAME);
+        setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, BEAN_NAME_VIEW_RESOLVER_BEAN_NAME);
         testInSpringContainer((context, env) -> {
             assertListener(context);
             assertNotNull(context.getBean(BEAN_NAME_VIEW_RESOLVER_BEAN_NAME));
@@ -135,7 +136,7 @@ class ExclusiveViewResolverApplicationListenerTest {
 
     @Test
     void testOnViewResolverNotFound() {
-        System.setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, "Not-Found");
+        setProperty(EXCLUSIVE_VIEW_RESOLVER_BEAN_NAME_PROPERTY_NAME, "Not-Found");
         testInSpringContainer((context, env) -> {
             assertListener(context);
         }, ExclusiveViewResolverApplicationListener.class);

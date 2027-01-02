@@ -134,7 +134,7 @@ public abstract class BeanUtils implements Utils {
      *
      * @param beanFactory {@link ListableBeanFactory}
      * @param beanClass   The  {@link Class} of Bean
-     * @return If present , return <code>true</code> , or <code>false</code>
+     * @return If present , return {@code true} , or {@code false}
      */
     public static boolean isBeanPresent(@Nonnull ListableBeanFactory beanFactory, @Nonnull Class<?> beanClass) {
         return isBeanPresent(beanFactory, beanClass, false);
